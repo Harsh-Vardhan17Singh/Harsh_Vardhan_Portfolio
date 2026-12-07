@@ -1,0 +1,1207 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harsh Vardhan Singh — AI/ML Engineer &amp; Full Stack Developer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#B51D04',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9381E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#006A63',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D3F3EE',
+        'light-on-secondary-container': '#004D47',
+        'light-tertiary': '#005FA2',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-background': '#F7F6F2',
+        'light-on-background': '#1A1917',
+        'light-surface': '#F7F6F2',
+        'light-surface-dim': '#E6E2DA',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2EFE9',
+        'light-surface-container': '#EFECE6',
+        'light-surface-container-high': '#E6E2DA',
+        'light-surface-container-highest': '#DDD8CE',
+        'light-on-surface': '#1A1917',
+        'light-on-surface-variant': '#57534E',
+        'light-outline': '#78716C',
+        'light-outline-variant': '#D6D1C7',
+        'light-inverse-surface': '#1A1917',
+        'light-inverse-on-surface': '#F7F6F2',
+        'dark-primary': '#FFB4A6',
+        'dark-on-primary': '#660900',
+        'dark-primary-container': '#D9381E',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#80D5CB',
+        'dark-on-secondary': '#003733',
+        'dark-secondary-container': '#00504A',
+        'dark-on-secondary-container': '#9CF2E8',
+        'dark-tertiary': '#A0CAFF',
+        'dark-on-tertiary': '#003259',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-background': '#161513',
+        'dark-on-background': '#F2EFE9',
+        'dark-surface': '#161513',
+        'dark-surface-dim': '#12110F',
+        'dark-surface-bright': '#292724',
+        'dark-surface-container-lowest': '#100F0D',
+        'dark-surface-container-low': '#1D1B19',
+        'dark-surface-container': '#24221F',
+        'dark-surface-container-high': '#2E2B28',
+        'dark-surface-container-highest': '#3A3632',
+        'dark-on-surface': '#F2EFE9',
+        'dark-on-surface-variant': '#C7C2B8',
+        'dark-outline': '#969087',
+        'dark-outline-variant': '#3D3A35',
+        'dark-inverse-surface': '#F2EFE9',
+        'dark-inverse-on-surface': '#1A1917',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '240ms',
+        'surface-enter': '450ms',
+        'stagger-step': '60ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+        'stagger-step': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'stagger-step': 'linear',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Instrument+Serif:ital@0;1&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Kinetic reveal animations (GPU-composited transform & opacity only, visible by default for static canvas) */
+    [data-reveal] {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    [data-reveal].is-visible {
+      animation: revealRise 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @keyframes revealRise {
+      from {
+        opacity: 0.01;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .hero-line {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(24px);
+      animation: heroLineIn 600ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .hero-line-1 { animation-delay: 60ms; }
+    .hero-line-2 { animation-delay: 160ms; }
+    .hero-line-3 { animation-delay: 260ms; }
+
+    @keyframes heroLineIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .tilt-frame {
+      transition: transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+      transform-style: preserve-3d;
+    }
+
+    /* 3D Skills Matrix Perspective Cards */
+    .skills-3d-stage {
+      perspective: 1100px;
+    }
+    .skill-3d-card {
+      transform-style: preserve-3d;
+      transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1), opacity 220ms ease, border-color 180ms ease;
+      will-change: transform;
+    }
+    .skill-3d-inner {
+      transform: translateZ(22px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      [data-reveal], .hero-line, .skill-3d-card {
+        opacity: 1 !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface dark:bg-dark-surface dark:text-dark-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Scroll Progress Hairline -->
+  <div id="scroll-progress" class="fixed top-0 left-0 h-0.5 bg-light-primary dark:bg-dark-primary z-50 w-full origin-left scale-x-0 transition-transform duration-state-change"></div>
+
+  <!-- Root Wrapper -->
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Architectural Header -->
+    <header class="sticky top-0 z-40 bg-light-surface/95 dark:bg-dark-surface/95 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <span class="w-2.5 h-2.5 rounded-full bg-light-primary dark:bg-dark-primary transition-transform duration-state-change group-hover:scale-125"></span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface dark:text-dark-on-surface font-semibold tracking-tight">HVS // 2026</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#work" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Work</a>
+          <a href="#experience" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Experience</a>
+          <a href="#research" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Research</a>
+          <a href="#stack" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change">Stack</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <button id="theme-toggle" type="button" aria-label="Toggle color theme" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change hover:border-light-outline dark:hover:border-dark-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+            <span id="theme-icon" class="material-symbols-outlined text-title-md">light_mode</span>
+          </button>
+
+          <!-- COMPONENT: button-with-icon -->
+          <button id="open-cmd-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary dark:hover:bg-dark-primary dark:hover:text-dark-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">terminal</span>
+            <span data-design-text-token="label-lg" class="text-label-lg">Command</span>
+            <span data-design-text-token="mono-sm" class="hidden sm:inline font-mono text-mono-sm opacity-75">⌘K</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION: Kinetic Editorial + Live Interactive Graph Playground -->
+      <section class="max-w-7xl mx-auto px-page-margin pt-12 pb-16 lg:pt-20 lg:pb-24 border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <!-- Hero Left: Typography & Actions -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span class="inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono">
+                <span class="w-2 h-2 rounded-full bg-light-secondary dark:bg-dark-secondary"></span>
+                <span data-design-text-token="label-sm" class="text-label-sm">AI/ML ENGINEER &amp; FULL STACK DEVELOPER</span>
+              </span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">
+                IILM UNIVERSITY · CGPA 9.04
+              </span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              <span class="hero-line hero-line-1">Harsh Vardhan Singh —</span><br>
+              <span class="hero-line hero-line-2">building <em class="italic text-light-primary dark:text-dark-primary">intelligent</em> systems</span><br>
+              <span class="hero-line hero-line-3">that scale in production.</span>
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+              Computer Science undergraduate engineering LLM-powered applications, graph intelligence platforms with Neo4j &amp; GraphSAGE, and resilient full-stack architectures.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+              <!-- COMPONENT: button-primary -->
+              <a href="#work" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="magnetic-btn inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg" class="text-label-lg">Explore Flagship Work</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <button id="hero-copy-email" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="magnetic-btn inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label transition-colors duration-state-change ease-state-change hover:border-light-outline dark:hover:border-dark-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+                <span id="hero-copy-label" data-design-text-token="label-lg" class="text-label-lg">Copy Email</span>
+              </button>
+            </div>
+
+            <!-- Key Telemetry Strip -->
+            <div class="grid grid-cols-3 gap-gutter-md pt-6 border-t border-light-outline-variant dark:border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface dark:text-dark-on-surface tabular-nums">150+</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">LeetCode Solved</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-title text-headline-md text-light-primary dark:text-dark-primary tabular-nums">+20%</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">AI Response Lift</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-title text-headline-md text-light-secondary dark:text-dark-secondary tabular-nums">10s</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">SaaS Gen Target</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Right: Option 2 — Interactive 3D Kinetic Neural Sphere -->
+          <div class="lg:col-span-5">
+            <div class="bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg overflow-hidden">
+              <div class="px-4 py-3 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm bg-light-surface-container-low dark:bg-dark-surface-container">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">public</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface">3D NEURAL SPHERE // AI CORE</span>
+                </div>
+                <button id="sphere-boost-btn" type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-mono transition-colors duration-state-change hover:opacity-90">
+                  <span data-design-text-token="label-sm" class="text-label-sm">Spin Boost</span>
+                </button>
+              </div>
+              <div class="relative h-80 lg:h-96 bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest">
+                <canvas id="sphere-canvas" class="w-full h-full block cursor-move"></canvas>
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between pointer-events-none">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant bg-light-surface/90 dark:bg-dark-surface/90 px-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant">
+                    Move cursor to orbit 3D sphere
+                  </span>
+                  <span id="sphere-readout" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary bg-light-surface/90 dark:bg-dark-surface/90 px-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant">
+                    64 Fibonacci Nodes
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FEATURED WORK: Split-Screen Editorial Dossiers -->
+      <section id="work" class="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-12" data-reveal>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">SELECTED SYSTEMS · 2026</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Flagship Engineering Work
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md text-pretty">
+            Production-oriented AI platforms combining graph neural networks, high-speed APIs, and interactive investigation workflows.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-16">
+
+          <!-- Project 1: Panopticon -->
+          <article id="project-panopticon" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start" data-reveal>
+            <div class="lg:col-span-6">
+              <div class="tilt-frame bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC-hgLtwJzZ4Ul36RU-O-zTP5IsM_I1yahavLUtrpdlDHxkgvIXgd1s1yyizAiZe0F6YbW-1qYsqsqwlQYNJDYGewXZDJ20ZYXe1yqEb_izqc1XI3NMxauO4sNpWYWLTE2nteot-h7pXMH32JXgyaB7ceP9AN3irW3Q3h7bx0DAOapgii6qdaVfXFKdHcQIHRpP8y2iH2KmKzqFXpoVWHqAqD_grtExKf6I2zuR63VQxKlXKfGARVVimj_x_2E" alt="Panopticon Intelligent Payment Graph AI architectural 3D sculpture" class="w-full h-72 lg:h-80 object-cover">
+                <div class="px-5 py-3 border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between bg-light-surface-container-low dark:bg-dark-surface-container">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">NEO4J · GRAPHSAGE · LOUVAIN</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">AUG 2026</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">GRAPH INTELLIGENCE</span>
+                <span class="text-light-outline-variant dark:text-dark-outline-variant">/</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">NEXT.JS · TYPESCRIPT · FASTAPI</span>
+              </div>
+
+              <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance">
+                Panopticon — Intelligent Payment Graph AI
+              </h3>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Built a relationship-driven investigation platform across connected payment entities, uniting graph embeddings with interactive filtering and evidence workflows.
+              </p>
+
+              <!-- COMPONENT: tabs-horizontal -->
+              <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full pt-2">
+                <div role="tablist" aria-label="Panopticon details" class="flex items-center gap-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant">
+                  <button role="tab" id="tab-pan-arch" aria-selected="true" aria-controls="panel-pan-arch" tabindex="0" data-tab-group="panopticon" class="pb-2.5 border-b-2 border-light-primary dark:border-dark-primary text-light-on-surface dark:text-dark-on-surface font-label transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="text-label-lg">Architecture</span>
+                  </button>
+                  <button role="tab" id="tab-pan-metrics" aria-selected="false" aria-controls="panel-pan-metrics" tabindex="-1" data-tab-group="panopticon" class="pb-2.5 border-b-2 border-transparent text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface font-label transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="text-label-lg">Capabilities</span>
+                  </button>
+                </div>
+
+                <div role="tabpanel" id="panel-pan-arch" aria-labelledby="tab-pan-arch" data-panel-group="panopticon" class="pt-4 flex flex-col gap-gutter-sm">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Modeled six core entity types in Neo4j and implemented GraphSAGE node embeddings paired with Louvain community detection for unsupervised cluster discovery.
+                  </p>
+                </div>
+
+                <div role="tabpanel" id="panel-pan-metrics" aria-labelledby="tab-pan-metrics" data-panel-group="panopticon" class="pt-4 hidden flex flex-col gap-gutter-sm">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    Interactive graph exploration, multi-hop relationship filtering, evidence inspection panels, and real-time FastAPI inference endpoints.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label transition-colors duration-state-change hover:border-light-primary">
+                  <span data-design-text-token="label-lg" class="text-label-lg">GitHub Repository</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: EchoStream -->
+          <article id="project-echostream" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start pt-8 border-t border-light-outline-variant dark:border-dark-outline-variant" data-reveal>
+            <div class="lg:col-span-6 lg:order-2">
+              <div class="tilt-frame bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAjY4irFmz5Not_D6ArWvt-kjHAYdOCo8drwtth85KjGSCQRSpqnyXxMKXTbiF5TncCjk0cQj51BT2ZpxorDLfYbaaUWqmUpFBcVcFS-8TFsaIzNotNsUPTy8qJw3KS6qGLsIKJOdOHLjvYvZARjUrc-4rPAf62leP9E6ErvohBqNcgRBCZt5fi1rjw0Nzm1xh5v_72pzKsDqjQayBAAM6_0g0HNTj6WNSXi8zMq1KB0LyvBcIt4ETBhSB1bJU" alt="EchoStream AI Content Repurposing SaaS prism 3D visual" class="w-full h-72 lg:h-80 object-cover">
+                <div class="px-5 py-3 border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between bg-light-surface-container-low dark:bg-dark-surface-container">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">FLASK · PYTHON · LLM APIS</span>
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">APR 2026</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:order-1 flex flex-col gap-gutter-md">
+              <div class="flex items-center gap-gutter-sm">
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">AI SAAS PLATFORM</span>
+                <span class="text-light-outline-variant dark:text-dark-outline-variant">/</span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">5 OUTPUT FORMATS · 10S TURNAROUND</span>
+              </div>
+
+              <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface dark:text-dark-on-surface text-balance">
+                EchoStream — AI Content Repurposing SaaS
+              </h3>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Developed and deployed an automated content repurposing engine that transforms a single source input into five platform-ready formats in under 10 seconds.
+              </p>
+
+              <!-- Interactive 5-Format Pipeline Previewer -->
+              <div class="bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface">INTERACTIVE PIPELINE PREVIEW</span>
+                  <button id="simulate-echo-btn" type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-3 py-1 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-mono transition-colors duration-state-change hover:opacity-90">
+                    <span class="material-symbols-outlined text-label-lg" aria-hidden="true">play_arrow</span>
+                    <span data-design-text-token="label-sm" class="text-label-sm">Run Split</span>
+                  </button>
+                </div>
+                <div id="echo-formats" class="grid grid-cols-5 gap-gutter-xs pt-1">
+                  <div class="echo-pill px-2 py-1.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-center transition-colors duration-state-change">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">LinkedIn</span>
+                  </div>
+                  <div class="echo-pill px-2 py-1.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-center transition-colors duration-state-change">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Thread</span>
+                  </div>
+                  <div class="echo-pill px-2 py-1.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-center transition-colors duration-state-change">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Blog</span>
+                  </div>
+                  <div class="echo-pill px-2 py-1.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-center transition-colors duration-state-change">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Digest</span>
+                  </div>
+                  <div class="echo-pill px-2 py-1.5 rounded-sm bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-center transition-colors duration-state-change">
+                    <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Script</span>
+                  </div>
+                </div>
+                <p id="echo-status" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                  Ready — click &#34;Run 5-Format Split&#34; to trace multi-channel generation.
+                </p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- EXPERIENCE SECTION: Interactive Experience Timeline -->
+      <section id="experience" class="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant" data-reveal>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">CAREER TIMELINE · 2024 – 2028</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Interactive Experience Timeline
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Step through each milestone to trace deliverables, system architecture, and measurable impact.
+            </p>
+          </div>
+
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-start">
+            <!-- Vertical Timeline Rail -->
+            <div class="md:col-span-5 relative pl-6 flex flex-col gap-gutter-md">
+              <div class="absolute left-2 top-3 bottom-3 w-0.5 bg-light-outline-variant dark:bg-dark-outline-variant"></div>
+              <div id="timeline-progress" class="absolute left-2 top-3 w-0.5 bg-light-primary dark:bg-dark-primary transition-all duration-surface-enter ease-surface-enter" style="height: 24%;"></div>
+
+              <button type="button" data-exp-target="abreonix" data-step-pct="24%" aria-pressed="true" class="exp-selector relative text-left bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-2 border-light-primary dark:border-dark-primary rounded-lg p-4 flex flex-col gap-gutter-xs transition-all duration-card-hover ease-card-hover">
+                <span class="timeline-dot absolute -left-5 top-5 w-3 h-3 rounded-full bg-light-primary dark:bg-dark-primary ring-4 ring-light-surface dark:ring-dark-surface transition-transform duration-state-change"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary tabular-nums">JUN – AUG 2026</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Abreonix CyberSecurity</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">AI &amp; Full Stack Dev</span>
+              </button>
+
+              <button type="button" data-exp-target="rajsoft" data-step-pct="62%" aria-pressed="false" class="exp-selector relative text-left bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 flex flex-col gap-gutter-xs transition-all duration-card-hover ease-card-hover hover:border-light-outline dark:hover:border-dark-outline">
+                <span class="timeline-dot absolute -left-5 top-5 w-3 h-3 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant ring-4 ring-light-surface dark:ring-dark-surface transition-transform duration-state-change"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">JAN – FEB 2026</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">RajSoftTravel</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Freelance Full Stack</span>
+              </button>
+
+              <button type="button" data-exp-target="iilm" data-step-pct="100%" aria-pressed="false" class="exp-selector relative text-left bg-light-surface-container-low dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 flex flex-col gap-gutter-xs transition-all duration-card-hover ease-card-hover hover:border-light-outline dark:hover:border-dark-outline">
+                <span class="timeline-dot absolute -left-5 top-5 w-3 h-3 rounded-full bg-light-outline-variant dark:bg-dark-outline-variant ring-4 ring-light-surface dark:ring-dark-surface transition-transform duration-state-change"></span>
+                <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">2024 – 2028</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">IILM University</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">B.Tech CSE · 9.04 CGPA</span>
+              </button>
+            </div>
+
+            <!-- Animated Milestone Detail Panel -->
+            <div class="md:col-span-7 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-6 overflow-hidden">
+              <div id="exp-panel-abreonix" class="exp-panel flex flex-col gap-gutter-md transition-all duration-surface-enter ease-surface-enter">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-4">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Abreonix CyberSecurity</h3>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">REMOTE · AI &amp; FULL STACK</p>
+                  </div>
+                  <span class="shrink-0 self-start sm:self-auto px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">+20% AI Accuracy</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Developed frontend components and contributed to backend services for an AI-enabled cybersecurity platform.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Integrated frontend interfaces with Node.js backend APIs and LLM-powered response pipelines.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Executed structured AI response testing, contributing to a 20% improvement in response quality.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div id="exp-panel-rajsoft" class="exp-panel hidden flex flex-col gap-gutter-md transition-all duration-surface-enter ease-surface-enter">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-4">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">RajSoftTravel</h3>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">REMOTE · FREELANCE FULL STACK</p>
+                  </div>
+                  <span class="shrink-0 self-start sm:self-auto px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">+30% Efficiency</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Built scalable Node.js REST APIs for a tourism platform, improving data handling efficiency by ~30%.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-secondary dark:text-dark-secondary mt-0.5" aria-hidden="true">check_circle</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Optimized backend query and payload performance to support over 100 daily user interactions reliably.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div id="exp-panel-iilm" class="exp-panel hidden flex flex-col gap-gutter-md transition-all duration-surface-enter ease-surface-enter">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm border-b border-light-outline-variant dark:border-dark-outline-variant pb-4">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">IILM University</h3>
+                    <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GREATER NOIDA · B.TECH CSE</p>
+                  </div>
+                  <span class="shrink-0 self-start sm:self-auto px-3 py-1 rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container font-mono text-label-sm tabular-nums" data-design-text-token="label-sm">9.04 CGPA</span>
+                </div>
+                <ul class="flex flex-col gap-gutter-sm">
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">school</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Academic focus on Artificial Intelligence, Machine Learning, Full Stack Development, and Problem Solving.</span>
+                  </li>
+                  <li class="flex items-start gap-gutter-sm">
+                    <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary mt-0.5" aria-hidden="true">code</span>
+                    <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Solved 150+ coding problems on LeetCode (100+ in C++, 25+ in SQL) alongside academic cybersecurity research.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- RESEARCH & TECHNICAL STACK SECTION -->
+      <section id="research" class="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant" data-reveal>
+        <div class="flex flex-col gap-gutter-xs mb-10">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">ACADEMIC RESEARCH · 2026</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            Security &amp; AI Research
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch mb-16">
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-6 flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">NETWORK SECURITY · 2026</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">ML-Based Network Intrusion Detection (NIDS)</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Researched machine learning pipelines for classifying malicious network traffic, analyzing feature engineering, dataset characteristics, and model accuracy.
+            </p>
+          </article>
+
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-6 flex flex-col gap-gutter-md">
+            <header class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">CRYPTOGRAPHIC AUTH · 2026</span>
+              <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">AI-Based Digital Signature Verification</h3>
+            </header>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Conducted academic research combining artificial intelligence with cryptographic authentication to strengthen identity verification and digital trust.
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive 3D Skills Matrix with Particle Animations -->
+        <div id="stack" class="flex flex-col gap-gutter-lg pt-8 border-t border-light-outline-variant dark:border-dark-outline-variant">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+            <div>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">INTERACTIVE 3D MATRIX · PARTICLE FIELD</span>
+              <h3 data-design-text-token="headline-md" class="font-title text-headline-md text-light-on-surface dark:text-dark-on-surface">Technical Stack &amp; Credentials</h3>
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter technical skills">
+              <button type="button" data-skill-filter="all" aria-pressed="true" data-component-id="chip-selected" data-component-type="chip" data-component-variant="filter" class="skill-chip px-4 py-1.5 rounded-full bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface border border-light-inverse-surface font-mono transition-colors duration-state-change">
+                <span data-design-text-token="label-sm" class="text-label-sm">All</span>
+              </button>
+              <button type="button" data-skill-filter="ai" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="skill-chip px-4 py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-mono transition-colors duration-state-change hover:border-light-outline">
+                <span data-design-text-token="label-sm" class="text-label-sm">AI / ML</span>
+              </button>
+              <button type="button" data-skill-filter="fullstack" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="skill-chip px-4 py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-mono transition-colors duration-state-change hover:border-light-outline">
+                <span data-design-text-token="label-sm" class="text-label-sm">Full Stack</span>
+              </button>
+              <button type="button" data-skill-filter="security" aria-pressed="false" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" class="skill-chip px-4 py-1.5 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-mono transition-colors duration-state-change hover:border-light-outline">
+                <span data-design-text-token="label-sm" class="text-label-sm">Security &amp; DBs</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3D Particle Stage + Interactive 3D Skill Cards -->
+          <div id="skills-3d-container" class="relative rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-lowest overflow-hidden p-5 lg:p-6">
+            <canvas id="skills-particles-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+
+            <div class="relative z-10 flex items-center justify-between gap-gutter-sm mb-5 pb-3 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                Hover cards for 3D depth tilt · Move cursor to steer particle field
+              </span>
+              <button id="burst-particles-btn" type="button" class="shrink-0 inline-flex items-center gap-gutter-xs px-3 py-1 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-mono transition-colors duration-state-change hover:bg-light-primary-container">
+                <span class="material-symbols-outlined text-label-lg" aria-hidden="true">flare</span>
+                <span data-design-text-token="label-sm" class="text-label-sm">Pulse Field</span>
+              </button>
+            </div>
+
+            <div id="skills-grid" class="skills-3d-stage relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+              <div data-skill-cat="ai fullstack" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-primary dark:hover:border-dark-primary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">CORE · AI &amp; BACKEND</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Python &amp; FastAPI</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Flask, REST APIs, ML pipelines</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="ai" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-secondary dark:hover:border-dark-secondary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">GRAPH INTELLIGENCE</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">GraphSAGE &amp; Louvain</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Node embeddings &amp; clustering</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="ai" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-primary dark:hover:border-dark-primary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">GENERATIVE AI</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">LLM Integration</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">+20% response accuracy lift</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="fullstack" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-secondary dark:hover:border-dark-secondary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">FRONTEND SYSTEM</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Next.js &amp; TypeScript</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">HTML, CSS, Vercel deploys</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="fullstack" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-primary dark:hover:border-dark-primary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">BACKEND RUNTIME</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Node.js &amp; JavaScript</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">+30% API handling efficiency</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="fullstack" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-secondary dark:hover:border-dark-secondary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">ALGORITHMS</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">C++ &amp; DSA</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">150+ LeetCode (100+ C++)</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="security" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-primary dark:hover:border-dark-primary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">DATABASES</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Neo4j &amp; SQL</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Graph modeling &amp; 25+ SQL</span>
+                </div>
+              </div>
+
+              <div data-skill-cat="security" class="skill-pill skill-3d-card bg-light-surface-container-lowest/90 dark:bg-dark-surface-container/90 border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-4 hover:border-light-secondary dark:hover:border-dark-secondary">
+                <div class="skill-3d-inner flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">CYBERSECURITY</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">NIDS &amp; Signatures</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Traffic analysis &amp; auth</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications Compact Row -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md pt-4">
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container rounded p-4 border border-light-outline-variant dark:border-dark-outline-variant">
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Python Programming</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">GeeksforGeeks</p>
+            </div>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container rounded p-4 border border-light-outline-variant dark:border-dark-outline-variant">
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">C Programming</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Infosys</p>
+            </div>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container rounded p-4 border border-light-outline-variant dark:border-dark-outline-variant">
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Cisco Virtual Internship</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Cisco Academy</p>
+            </div>
+            <div class="bg-light-surface-container-low dark:bg-dark-surface-container rounded p-4 border border-light-outline-variant dark:border-dark-outline-variant">
+              <p data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Web Development</p>
+              <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Udemy · Hitesh Choudhary</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer & Instant Contact -->
+    <footer class="max-w-7xl w-full mx-auto px-page-margin py-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Harsh Vardhan Singh</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Greater Noida, India · +91 6375630121 · harshatwork171827@gmail.com</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-md">
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors">LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors">GitHub</a>
+        <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors">LeetCode</a>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Interactive Command Palette Modal (⌘K) -->
+  <div id="cmd-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-light-on-surface/40 p-4" role="dialog" aria-modal="true" aria-labelledby="cmd-title">
+    <div class="w-full max-w-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant rounded-lg overflow-hidden shadow-xl">
+      <div class="px-4 py-3 border-b border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-primary dark:text-dark-primary" aria-hidden="true">terminal</span>
+          <span id="cmd-title" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface dark:text-dark-on-surface">HARSH_OS // QUICK COMMANDS</span>
+        </div>
+        <button id="close-cmd-btn" type="button" aria-label="Close command palette" class="inline-flex items-center justify-center w-8 h-8 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+      <div class="p-3 flex flex-col gap-gutter-xs">
+        <a href="#project-panopticon" class="cmd-action flex items-center justify-between px-3 py-2.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Jump to Panopticon (Graph AI)</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">WORK 01</span>
+        </a>
+        <a href="#project-echostream" class="cmd-action flex items-center justify-between px-3 py-2.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Jump to EchoStream (AI SaaS)</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">WORK 02</span>
+        </a>
+        <button id="cmd-copy-email" type="button" class="cmd-action w-full text-left flex items-center justify-between px-3 py-2.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Copy Email (harshatwork171827@gmail.com)</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary dark:text-dark-primary">COPY</span>
+        </button>
+        <button id="cmd-toggle-theme" type="button" class="cmd-action w-full text-left flex items-center justify-between px-3 py-2.5 rounded hover:bg-light-surface-container dark:hover:bg-dark-surface-container transition-colors">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Toggle Studio Light / Dark Mode</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary">THEME</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // 1. Scroll Progress Bar & IntersectionObserver Reveals
+      const progressBar = document.getElementById('scroll-progress');
+      window.addEventListener('scroll', () => {
+        const h = document.documentElement;
+        const max = h.scrollHeight - h.clientHeight;
+        const ratio = max > 0 ? h.scrollTop / max : 0;
+        if (progressBar) progressBar.style.transform = `scaleX(${ratio})`;
+      }, { passive: true });
+
+      const revealEls = document.querySelectorAll('[data-reveal]');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('is-visible'));
+      }
+
+      // 2. Interactive Theme Toggle
+      const htmlEl = document.documentElement;
+      const themeToggle = document.getElementById('theme-toggle');
+      const themeIcon = document.getElementById('theme-icon');
+      function toggleTheme() {
+        const isDark = htmlEl.classList.toggle('dark');
+        if (themeIcon) themeIcon.textContent = isDark ? 'light_mode' : 'dark_mode';
+      }
+      if (themeToggle) themeToggle.addEventListener('click', toggleTheme);
+
+      // 3. Command Palette (⌘K / Ctrl+K)
+      const cmdModal = document.getElementById('cmd-modal');
+      const openCmdBtn = document.getElementById('open-cmd-btn');
+      const closeCmdBtn = document.getElementById('close-cmd-btn');
+      const cmdToggleTheme = document.getElementById('cmd-toggle-theme');
+      const cmdCopyEmail = document.getElementById('cmd-copy-email');
+
+      function openCmd() {
+        if (!cmdModal) return;
+        cmdModal.classList.remove('hidden');
+        cmdModal.classList.add('flex');
+      }
+      function closeCmd() {
+        if (!cmdModal) return;
+        cmdModal.classList.add('hidden');
+        cmdModal.classList.remove('flex');
+      }
+      if (openCmdBtn) openCmdBtn.addEventListener('click', openCmd);
+      if (closeCmdBtn) closeCmdBtn.addEventListener('click', closeCmd);
+      if (cmdModal) {
+        cmdModal.addEventListener('click', (e) => {
+          if (e.target === cmdModal) closeCmd();
+        });
+      }
+      document.querySelectorAll('.cmd-action').forEach((el) => {
+        el.addEventListener('click', () => {
+          if (el === cmdToggleTheme) toggleTheme();
+          closeCmd();
+        });
+      });
+      document.addEventListener('keydown', (e) => {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          cmdModal && cmdModal.classList.contains('hidden') ? openCmd() : closeCmd();
+        } else if (e.key === 'Escape') {
+          closeCmd();
+        }
+      });
+
+      // 4. Copy Email with Feedback
+      const heroCopyBtn = document.getElementById('hero-copy-email');
+      const heroCopyLabel = document.getElementById('hero-copy-label');
+      function copyEmail() {
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText('harshatwork171827@gmail.com').catch(() => {});
+        }
+        if (heroCopyLabel) {
+          heroCopyLabel.textContent = 'Copied to Clipboard';
+          setTimeout(() => { heroCopyLabel.textContent = 'Copy Email'; }, 1800);
+        }
+      }
+      if (heroCopyBtn) heroCopyBtn.addEventListener('click', copyEmail);
+      if (cmdCopyEmail) cmdCopyEmail.addEventListener('click', copyEmail);
+
+      // 5. Project Tabs (Panopticon)
+      document.querySelectorAll('[data-tab-group="panopticon"]').forEach((tab) => {
+        tab.addEventListener('click', () => {
+          document.querySelectorAll('[data-tab-group="panopticon"]').forEach((t) => {
+            t.setAttribute('aria-selected', 'false');
+            t.classList.remove('border-light-primary', 'dark:border-dark-primary', 'text-light-on-surface', 'dark:text-dark-on-surface');
+            t.classList.add('border-transparent', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          });
+          tab.setAttribute('aria-selected', 'true');
+          tab.classList.add('border-light-primary', 'dark:border-dark-primary', 'text-light-on-surface', 'dark:text-dark-on-surface');
+          tab.classList.remove('border-transparent', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          document.querySelectorAll('[data-panel-group="panopticon"]').forEach((p) => p.classList.add('hidden'));
+          const target = document.getElementById(tab.getAttribute('aria-controls'));
+          if (target) target.classList.remove('hidden');
+        });
+      });
+
+      // 6. EchoStream 5-Format Simulator
+      const echoBtn = document.getElementById('simulate-echo-btn');
+      const echoPills = document.querySelectorAll('.echo-pill');
+      const echoStatus = document.getElementById('echo-status');
+      if (echoBtn) {
+        echoBtn.addEventListener('click', () => {
+          echoPills.forEach((p) => p.classList.remove('border-light-secondary', 'bg-light-secondary-container'));
+          if (echoStatus) echoStatus.textContent = 'Generating 5 formats via Flask LLM pipeline...';
+          echoPills.forEach((pill, idx) => {
+            setTimeout(() => {
+              pill.classList.add('border-light-secondary', 'bg-light-secondary-container');
+              if (idx === echoPills.length - 1 && echoStatus) {
+                echoStatus.textContent = 'Completed 5 formats in 8.4s — Ready for multi-platform publishing.';
+              }
+            }, (idx + 1) * 180);
+          });
+        });
+      }
+
+      // 7. Interactive Experience Timeline with Smooth Transitions
+      const expSelectors = document.querySelectorAll('.exp-selector');
+      const expPanels = document.querySelectorAll('.exp-panel');
+      const timelineProgress = document.getElementById('timeline-progress');
+      expSelectors.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const targetId = 'exp-panel-' + btn.getAttribute('data-exp-target');
+          const pct = btn.getAttribute('data-step-pct') || '24%';
+          if (timelineProgress) timelineProgress.style.height = pct;
+
+          expSelectors.forEach((b) => {
+            b.setAttribute('aria-pressed', 'false');
+            b.classList.remove('border-2', 'border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-low');
+            b.classList.add('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container');
+            const dot = b.querySelector('.timeline-dot');
+            if (dot) {
+              dot.classList.remove('bg-light-primary', 'dark:bg-dark-primary', 'scale-125');
+              dot.classList.add('bg-light-outline-variant', 'dark:bg-dark-outline-variant');
+            }
+          });
+
+          btn.setAttribute('aria-pressed', 'true');
+          btn.classList.add('border-2', 'border-light-primary', 'dark:border-dark-primary', 'bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-low');
+          btn.classList.remove('border', 'border-light-outline-variant', 'dark:border-dark-outline-variant', 'bg-light-surface-container-low', 'dark:bg-dark-surface-container');
+          const activeDot = btn.querySelector('.timeline-dot');
+          if (activeDot) {
+            activeDot.classList.add('bg-light-primary', 'dark:bg-dark-primary', 'scale-125');
+            activeDot.classList.remove('bg-light-outline-variant', 'dark:bg-dark-outline-variant');
+          }
+
+          expPanels.forEach((p) => {
+            p.classList.add('hidden', 'opacity-0', 'translate-y-2');
+          });
+          const panel = document.getElementById(targetId);
+          if (panel) {
+            panel.classList.remove('hidden');
+            requestAnimationFrame(() => {
+              panel.classList.remove('opacity-0', 'translate-y-2');
+            });
+          }
+        });
+      });
+
+      // 8. Filterable Skill Matrix
+      const skillChips = document.querySelectorAll('.skill-chip');
+      const skillPills = document.querySelectorAll('.skill-pill');
+      skillChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const filter = chip.getAttribute('data-skill-filter');
+          skillChips.forEach((c) => {
+            c.setAttribute('aria-pressed', 'false');
+            c.classList.remove('bg-light-inverse-surface', 'dark:bg-dark-inverse-surface', 'text-light-inverse-on-surface', 'dark:text-dark-inverse-on-surface');
+            c.classList.add('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-low', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          chip.classList.add('bg-light-inverse-surface', 'dark:bg-dark-inverse-surface', 'text-light-inverse-on-surface', 'dark:text-dark-inverse-on-surface');
+          chip.classList.remove('bg-light-surface-container-lowest', 'dark:bg-dark-surface-container-low', 'text-light-on-surface-variant', 'dark:text-dark-on-surface-variant');
+
+          skillPills.forEach((pill) => {
+            const cats = pill.getAttribute('data-skill-cat') || '';
+            if (filter === 'all' || cats.includes(filter)) {
+              pill.classList.remove('opacity-25');
+            } else {
+              pill.classList.add('opacity-25');
+            }
+          });
+        });
+      });
+
+      // 9. Interactive 3D Kinetic Fibonacci Neural Sphere
+      const sphereCanvas = document.getElementById('sphere-canvas');
+      const sphereBoostBtn = document.getElementById('sphere-boost-btn');
+      if (sphereCanvas && sphereCanvas.getContext) {
+        const sCtx = sphereCanvas.getContext('2d');
+        let sw = 0, sh = 0, sdpr = window.devicePixelRatio || 1;
+        let rotY = 0, rotX = 0.25, velY = 0.006, velX = 0.002;
+        const count = 64;
+        const golden = Math.PI * (3 - Math.sqrt(5));
+        const pts = Array.from({ length: count }, (_, i) => {
+          const y = 1 - (i / (count - 1)) * 2;
+          const r = Math.sqrt(1 - y * y);
+          const theta = golden * i;
+          return { x: Math.cos(theta) * r, y, z: Math.sin(theta) * r, tone: i % 3 };
+        });
+
+        function resizeSphere() {
+          const rect = sphereCanvas.parentElement.getBoundingClientRect();
+          sw = rect.width || 480;
+          sh = rect.height || 340;
+          sphereCanvas.width = sw * sdpr;
+          sphereCanvas.height = sh * sdpr;
+          sCtx.setTransform(sdpr, 0, 0, sdpr, 0, 0);
+        }
+        resizeSphere();
+        window.addEventListener('resize', resizeSphere);
+
+        sphereCanvas.addEventListener('pointermove', (e) => {
+          const rect = sphereCanvas.getBoundingClientRect();
+          velY = ((e.clientX - rect.left) / sw - 0.5) * 0.04;
+          velX = ((e.clientY - rect.top) / sh - 0.5) * 0.03;
+        });
+        if (sphereBoostBtn) {
+          sphereBoostBtn.addEventListener('click', () => { velY = 0.08; });
+        }
+
+        function tickSphere() {
+          const isDark = htmlEl.classList.contains('dark');
+          sCtx.clearRect(0, 0, sw, sh);
+          rotY += velY;
+          rotX += velX;
+          velY = velY * 0.98 + 0.006 * 0.02;
+          velX = velX * 0.98 + 0.002 * 0.02;
+
+          const rad = Math.min(sw, sh) * 0.34;
+          const cy = Math.cos(rotY), sy = Math.sin(rotY);
+          const cx = Math.cos(rotX), sx = Math.sin(rotX);
+
+          const projected = pts.map((p) => {
+            const x1 = p.x * cy - p.z * sy;
+            const z1 = p.z * cy + p.x * sy;
+            const y2 = p.y * cx - z1 * sx;
+            const z2 = z1 * cx + p.y * sx;
+            const scale = 2.4 / (2.4 - z2 * 0.6);
+            return { sx: sw / 2 + x1 * rad * scale, sy: sh / 2 + y2 * rad * scale, z: z2, scale, tone: p.tone };
+          }).sort((a, b) => a.z - b.z);
+
+          projected.forEach((pt, idx) => {
+            if (idx > 0 && idx % 2 === 0) {
+              const prev = projected[idx - 1];
+              sCtx.strokeStyle = isDark ? 'rgba(199,194,184,0.14)' : 'rgba(87,83,78,0.14)';
+              sCtx.lineWidth = 1;
+              sCtx.beginPath();
+              sCtx.moveTo(prev.sx, prev.sy);
+              sCtx.lineTo(pt.sx, pt.sy);
+              sCtx.stroke();
+            }
+            const r = Math.max(2, pt.scale * 4.2);
+            sCtx.beginPath();
+            sCtx.arc(pt.sx, pt.sy, r, 0, Math.PI * 2);
+            sCtx.fillStyle = pt.tone === 0
+              ? (isDark ? '#FFB4A6' : '#B51D04')
+              : pt.tone === 1
+                ? (isDark ? '#80D5CB' : '#006A63')
+                : (isDark ? '#C7C2B8' : '#1A1917');
+            sCtx.fill();
+          });
+
+          requestAnimationFrame(tickSphere);
+        }
+        requestAnimationFrame(tickSphere);
+      }
+
+      // 10. Interactive 3D Skills Matrix Tilt & 3D Particle Field
+      const skillsContainer = document.getElementById('skills-3d-container');
+      const pCanvas = document.getElementById('skills-particles-canvas');
+      const burstBtn = document.getElementById('burst-particles-btn');
+
+      document.querySelectorAll('.skill-3d-card').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.transform = `rotateX(${(-y * 14).toFixed(2)}deg) rotateY(${(x * 14).toFixed(2)}deg) translateZ(6px)`;
+        });
+        card.addEventListener('pointerleave', () => {
+          card.style.transform = 'rotateX(0deg) rotateY(0deg) translateZ(0px)';
+        });
+      });
+
+      if (pCanvas && pCanvas.getContext && skillsContainer) {
+        const pCtx = pCanvas.getContext('2d');
+        let pw = 0, ph = 0, pdpr = window.devicePixelRatio || 1;
+        let pointerX = 0, pointerY = 0, burst = 0;
+
+        const particles = Array.from({ length: 48 }, (_, i) => ({
+          x: (Math.random() - 0.5) * 900,
+          y: (Math.random() - 0.5) * 420,
+          z: Math.random() * 400 + 80,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: (Math.random() - 0.5) * 0.45,
+          vz: (Math.random() - 0.5) * 0.6,
+          tone: i % 2 === 0 ? 'primary' : 'secondary'
+        }));
+
+        function resizeParticles() {
+          const rect = skillsContainer.getBoundingClientRect();
+          pw = rect.width || 900;
+          ph = rect.height || 380;
+          pCanvas.width = pw * pdpr;
+          pCanvas.height = ph * pdpr;
+          pCtx.setTransform(pdpr, 0, 0, pdpr, 0, 0);
+        }
+        resizeParticles();
+        window.addEventListener('resize', resizeParticles);
+
+        skillsContainer.addEventListener('pointermove', (e) => {
+          const rect = skillsContainer.getBoundingClientRect();
+          pointerX = ((e.clientX - rect.left) / pw - 0.5) * 40;
+          pointerY = ((e.clientY - rect.top) / ph - 0.5) * 30;
+        });
+
+        if (burstBtn) {
+          burstBtn.addEventListener('click', () => {
+            burst = 1;
+            particles.forEach((p) => {
+              p.vx += (Math.random() - 0.5) * 2.4;
+              p.vy += (Math.random() - 0.5) * 2.4;
+            });
+          });
+        }
+
+        function tickParticles() {
+          const isDark = htmlEl.classList.contains('dark');
+          pCtx.clearRect(0, 0, pw, ph);
+          if (burst > 0) burst = Math.max(0, burst - 0.02);
+
+          const focal = 360;
+          const projected = [];
+
+          particles.forEach((p) => {
+            p.x += p.vx;
+            p.y += p.vy;
+            p.z += p.vz;
+            p.vx *= 0.992;
+            p.vy *= 0.992;
+            if (Math.abs(p.vx) < 0.15) p.vx += (Math.random() - 0.5) * 0.05;
+            if (Math.abs(p.vy) < 0.15) p.vy += (Math.random() - 0.5) * 0.05;
+
+            if (p.x < -520 || p.x > 520) p.vx *= -1;
+            if (p.y < -260 || p.y > 260) p.vy *= -1;
+            if (p.z < 60 || p.z > 480) p.vz *= -1;
+
+            const scale = focal / (focal + p.z);
+            const sx = pw / 2 + (p.x - pointerX) * scale;
+            const sy = ph / 2 + (p.y - pointerY) * scale;
+            projected.push({ sx, sy, scale, tone: p.tone });
+          });
+
+          // Constellation lines
+          for (let i = 0; i < projected.length; i++) {
+            for (let j = i + 1; j < projected.length; j++) {
+              const a = projected[i], b = projected[j];
+              const dist = Math.hypot(a.sx - b.sx, a.sy - b.sy);
+              if (dist < 110) {
+                const alpha = (1 - dist / 110) * (isDark ? 0.22 : 0.14);
+                pCtx.strokeStyle = a.tone === 'primary'
+                  ? `rgba(255,180,166,${alpha})`
+                  : `rgba(128,213,203,${alpha})`;
+                pCtx.lineWidth = 1;
+                pCtx.beginPath();
+                pCtx.moveTo(a.sx, a.sy);
+                pCtx.lineTo(b.sx, b.sy);
+                pCtx.stroke();
+              }
+            }
+          }
+
+          // Particles
+          projected.forEach((pt) => {
+            const radius = Math.max(1.2, pt.scale * (3.2 + burst * 2));
+            pCtx.beginPath();
+            pCtx.arc(pt.sx, pt.sy, radius, 0, Math.PI * 2);
+            if (pt.tone === 'primary') {
+              pCtx.fillStyle = isDark ? 'rgba(255,180,166,0.75)' : 'rgba(181,29,4,0.55)';
+            } else {
+              pCtx.fillStyle = isDark ? 'rgba(128,213,203,0.75)' : 'rgba(0,106,99,0.55)';
+            }
+            pCtx.fill();
+          });
+
+          requestAnimationFrame(tickParticles);
+        }
+        requestAnimationFrame(tickParticles);
+      }
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,99 @@
+/* Kinetic Editorial & Next-Level Motion Utilities */
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+/* 3D Skills Matrix Perspective Cards */
+.skills-3d-stage {
+  perspective: 1100px;
+}
+
+.skill-3d-card {
+  transform-style: preserve-3d;
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 220ms ease,
+    border-color 180ms ease,
+    box-shadow 220ms ease;
+  will-change: transform;
+}
+
+.skill-3d-inner {
+  transform: translateZ(20px);
+}
+
+/* Ambient shimmer border on featured interactive surfaces */
+@keyframes pulseRing {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: inherit;
+  animation: pulseRing 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Glitch / cyber scanline hover accent for terminal badges */
+@keyframes scanBeam {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(400%);
+  }
+}
+
+.scan-overlay::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  height: 25%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(128, 213, 203, 0.08),
+    transparent
+  );
+  pointer-events: none;
+  animation: scanBeam 5.5s linear infinite;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .pulse-dot::after,
+  .scan-overlay::after {
+    animation: none !important;
+  }
+
+  .skill-3d-card {
+    transform: none !important;
+    transition: none !important;
+  }
+}
