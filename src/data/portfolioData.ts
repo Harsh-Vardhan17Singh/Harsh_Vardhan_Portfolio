@@ -112,7 +112,7 @@ export const PROFILE: ProfileData = {
   socials: {
     linkedin: 'https://www.linkedin.com/in/harsh-vardhan-singh/',
     github: 'https://github.com/Harsh-Vardhan17Singh',
-    leetcode: 'https://leetcode.com/u/harshvardhansingh/',
+    leetcode: 'https://leetcode.com/u/Harsh_Vardhan_Singh171827/',
   },
   metrics: [
     {
