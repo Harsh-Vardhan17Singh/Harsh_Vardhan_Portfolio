@@ -44,7 +44,11 @@ npm run dev
 
 ## Updating Your Profile & Links
 
-Edit `src/data/portfolioData.ts` to update your exact GitHub, LinkedIn, LeetCode URLs, or project repository links before publishing.
+Edit `src/data/portfolioData.ts` to update your LinkedIn URL, exact project repository links, or project demo URLs before publishing.
+
+- **GitHub**: [Harsh-Vardhan17Singh](https://github.com/Harsh-Vardhan17Singh)
+- **LeetCode**: [Harsh_Vardhan_Singh171827](https://leetcode.com/u/Harsh_Vardhan_Singh171827/)
+- **Portfolio Repository**: [Harsh_Vardhan_Portfolio](https://github.com/Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio)
 
 ## Building & Publishing
 

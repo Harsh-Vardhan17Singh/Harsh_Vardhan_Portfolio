@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import {
   ArrowRight,
   Copy,
+  ExternalLink,
   FileText,
   Moon,
   Search,
@@ -126,6 +127,24 @@ export function CommandPalette({
             detail: PROFILE.phone,
             tone: 'primary',
           });
+        },
+      },
+      {
+        id: 'open-github',
+        label: 'Open GitHub Profile (Harsh-Vardhan17Singh)',
+        badge: 'GITHUB',
+        keywords: 'github profile repos code open',
+        run: () => {
+          window.open(PROFILE.socials.github, '_blank', 'noopener,noreferrer');
+        },
+      },
+      {
+        id: 'open-leetcode',
+        label: 'Open LeetCode Profile (150+ Solved)',
+        badge: 'LEETCODE',
+        keywords: 'leetcode dsa competitive programming c++ sql',
+        run: () => {
+          window.open(PROFILE.socials.leetcode, '_blank', 'noopener,noreferrer');
         },
       },
       {
@@ -283,6 +302,8 @@ export function CommandPalette({
                           <FileText className="w-4 h-4 text-light-secondary dark:text-dark-secondary" />
                         ) : action.id === 'boost-sphere' ? (
                           <Sparkles className="w-4 h-4 text-light-primary dark:text-dark-primary" />
+                        ) : action.id.startsWith('open-') ? (
+                          <ExternalLink className="w-4 h-4 text-light-secondary dark:text-dark-secondary" />
                         ) : (
                           <ArrowRight className="w-4 h-4 text-light-on-surface-variant dark:text-dark-on-surface-variant" />
                         )}
