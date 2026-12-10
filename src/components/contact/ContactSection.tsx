@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Check, Copy, Mail, MapPin, Phone, Send } from 'lucide-react';
+import { Check, Copy, ExternalLink, Loader2, Mail, MapPin, Phone, Send } from 'lucide-react';
 import { PROFILE } from '../../data/portfolioData';
 import { useToast } from '../../hooks/useToast';
 
@@ -12,21 +12,34 @@ export function ContactSection() {
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState('');
+  const [sending, setSending] = useState(false);
   const [submitted, setSubmitted] = useState(false);
-  const [copiedField, setCopiedField] = useState<'email' | 'phone' | null>(null);
+  const [copiedField, setCopiedField] = useState<'email' | 'phone' | 'draft' | null>(null);
 
-  const handleCopy = (value: string, field: 'email' | 'phone', label: string) => {
+  const handleCopy = (value: string, field: 'email' | 'phone' | 'draft', label: string) => {
     navigator.clipboard?.writeText(value).catch(() => {});
     setCopiedField(field);
     pushToast({
       message: `${label} copied`,
-      detail: value,
+      detail: field === 'draft' ? 'Paste into any email client' : value,
       tone: 'primary',
     });
     setTimeout(() => setCopiedField(null), 1600);
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const buildSubject = () => `[Portfolio · ${topic}] Query from ${name.trim() || 'Visitor'}`;
+  const buildBody = () =>
+    `From: ${name.trim() || 'Visitor'} (${email.trim() || 'no-email-provided'})\nTopic: ${topic}\n\n${message.trim()}`;
+
+  const mailtoHref = `mailto:${PROFILE.email}?subject=${encodeURIComponent(
+    buildSubject()
+  )}&body=${encodeURIComponent(buildBody())}`;
+
+  const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(
+    PROFILE.email
+  )}&su=${encodeURIComponent(buildSubject())}&body=${encodeURIComponent(buildBody())}`;
+
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!name.trim() || !email.trim() || !message.trim()) {
       pushToast({
@@ -36,16 +49,58 @@ export function ContactSection() {
       return;
     }
 
-    setSubmitted(true);
-    pushToast({
-      message: 'Message prepared for Harsh Vardhan Singh',
-      detail: `Topic: ${topic}`,
-      tone: 'secondary',
-    });
+    const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim());
+    if (!emailValid) {
+      pushToast({
+        message: 'Please enter a valid email address',
+        tone: 'neutral',
+      });
+      return;
+    }
 
-    const subject = encodeURIComponent(`[Portfolio · ${topic}] Message from ${name}`);
-    const body = encodeURIComponent(`From: ${name} (${email})\nTopic: ${topic}\n\n${message}`);
-    window.open(`mailto:${PROFILE.email}?subject=${subject}&body=${body}`, '_self');
+    setSending(true);
+    setSubmitted(false);
+
+    try {
+      const response = await fetch(`https://formsubmit.co/ajax/${PROFILE.email}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: name.trim(),
+          email: email.trim(),
+          topic,
+          message: message.trim(),
+          _subject: buildSubject(),
+          _template: 'table',
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error(`HTTP ${response.status}`);
+      }
+
+      setSubmitted(true);
+      setName('');
+      setEmail('');
+      setMessage('');
+      pushToast({
+        message: 'Query sent directly to Harsh!',
+        detail: `Delivered to ${PROFILE.email}`,
+        tone: 'secondary',
+      });
+    } catch {
+      pushToast({
+        message: 'Direct send blocked — opening Gmail / Mail fallback',
+        detail: 'You can also use Open in Gmail or Copy Draft below',
+        tone: 'neutral',
+      });
+      window.open(gmailHref, '_blank', 'noopener,noreferrer');
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -202,16 +257,56 @@ export function ContactSection() {
             <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
               <span className="font-mono text-[12px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
                 {submitted
-                  ? 'Draft opened in your mail client!'
-                  : 'Opens pre-filled mail draft or copies directly'}
+                  ? 'Query delivered! Harsh will reply shortly.'
+                  : 'Sends directly to Harsh’s inbox · Gmail & Mail App options below'}
               </span>
 
               <button
                 type="submit"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container active:scale-95 transition-all"
+                disabled={sending}
+                className="inline-flex items-center gap-2 px-6 py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container disabled:opacity-60 active:scale-95 transition-all"
               >
-                <Send className="w-4 h-4" />
-                <span>Send Message</span>
+                {sending ? (
+                  <Loader2 className="w-4 h-4 animate-spin" />
+                ) : (
+                  <Send className="w-4 h-4" />
+                )}
+                <span>{sending ? 'Sending...' : 'Send Message'}</span>
+              </button>
+            </div>
+
+            {/* Direct Fallbacks */}
+            <div className="pt-3 border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60 flex flex-wrap items-center gap-3 font-mono text-[11px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
+              <span>Or compose via:</span>
+              <a
+                href={gmailHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary text-light-on-surface dark:text-dark-on-surface transition-colors"
+              >
+                <span>Gmail Web</span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
+              <a
+                href={mailtoHref}
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-secondary dark:hover:border-dark-secondary text-light-on-surface dark:text-dark-on-surface transition-colors"
+              >
+                <Mail className="w-3 h-3" />
+                <span>Mail App</span>
+              </a>
+              <button
+                type="button"
+                onClick={() =>
+                  handleCopy(`${buildSubject()}\n\n${buildBody()}`, 'draft', 'Query draft')
+                }
+                className="inline-flex items-center gap-1 px-2.5 py-1 rounded border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary text-light-on-surface dark:text-dark-on-surface transition-colors"
+              >
+                {copiedField === 'draft' ? (
+                  <Check className="w-3 h-3 text-light-secondary dark:text-dark-secondary" />
+                ) : (
+                  <Copy className="w-3 h-3" />
+                )}
+                <span>Copy Draft</span>
               </button>
             </div>
           </form>
