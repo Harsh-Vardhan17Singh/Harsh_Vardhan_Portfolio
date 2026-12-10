@@ -40,6 +40,7 @@ export interface ProjectItem {
   imageAlt: string;
   imageCaption: string;
   githubUrl: string;
+  liveUrl?: string;
   demoType: 'panopticon' | 'echostream';
   architecture: string;
   capabilities: string;
@@ -162,9 +163,8 @@ export const PROJECTS: ProjectItem[] = [
     title: 'Panopticon — Intelligent Payment Graph AI',
     summary:
       'Built a relationship-driven investigation platform across connected payment entities, uniting GraphSAGE embeddings with interactive filtering and evidence workflows.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC-hgLtwJzZ4Ul36RU-O-zTP5IsM_I1yahavLUtrpdlDHxkgvIXgd1s1yyizAiZe0F6YbW-1qYsqsqwlQYNJDYGewXZDJ20ZYXe1yqEb_izqc1XI3NMxauO4sNpWYWLTE2nteot-h7pXMH32JXgyaB7ceP9AN3irW3Q3h7bx0DAOapgii6qdaVfXFKdHcQIHRpP8y2iH2KmKzqFXpoVWHqAqD_grtExKf6I2zuR63VQxKlXKfGARVVimj_x_2E',
-    imageAlt: 'Panopticon Intelligent Payment Graph AI architectural 3D sculpture',
+    image: '/images/panopticon.png',
+    imageAlt: 'Panopticon Intelligent Payment Graph AI platform screenshot',
     imageCaption: 'NEO4J · GRAPHSAGE · LOUVAIN',
     githubUrl: 'https://github.com/Harsh-Vardhan17Singh',
     demoType: 'panopticon',
@@ -187,11 +187,11 @@ export const PROJECTS: ProjectItem[] = [
     title: 'EchoStream — AI Content Repurposing SaaS',
     summary:
       'Developed and deployed an automated AI SaaS platform that transforms a single long-form source into five platform-ready output formats targeting a 10-second turnaround.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAjY4irFmz5Not_D6ArWvt-kjHAYdOCo8drwtth85KjGSCQRSpqnyXxMKXTbiF5TncCjk0cQj51BT2ZpxorDLfYbaaUWqmUpFBcVcFS-8TFsaIzNotNsUPTy8qJw3KS6qGLsIKJOdOHLjvYvZARjUrc-4rPAf62leP9E6ErvohBqNcgRBCZt5fi1rjw0Nzm1xh5v_72pzKsDqjQayBAAM6_0g0HNTj6WNSXi8zMq1KB0LyvBcIt4ETBhSB1bJU',
-    imageAlt: 'EchoStream AI Content Repurposing SaaS prism 3D visual',
+    image: '/images/echostream.jpg',
+    imageAlt: 'EchoStream AI Content Repurposing SaaS platform screenshot',
     imageCaption: 'FLASK · PYTHON · LLM APIS',
     githubUrl: 'https://github.com/Harsh-Vardhan17Singh',
+    liveUrl: 'https://micro-saas-repurposing.vercel.app/',
     demoType: 'echostream',
     architecture:
       'Flask orchestration layer driving parallel prompt pipelines across LLM APIs with structured output schemas, persistent storage, and deployment-ready webhooks.',
