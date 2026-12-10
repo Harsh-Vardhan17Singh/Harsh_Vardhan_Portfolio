@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, CheckCircle2, Play } from 'lucide-react';
+import { ArrowUpRight, CheckCircle2, ExternalLink, Play } from 'lucide-react';
 import { PROJECTS, ProjectItem } from '../../data/portfolioData';
 import { EchoStreamSandbox } from './EchoStreamSandbox';
 import { PanopticonDemoModal } from './PanopticonDemoModal';
@@ -28,7 +28,7 @@ function TiltMediaCard({ project }: { project: ProjectItem }) {
           src={project.image}
           alt={project.imageAlt}
           loading="lazy"
-          className="w-full h-72 lg:h-80 object-cover transition-transform duration-500 hover:scale-105"
+          className="w-full h-72 lg:h-80 object-cover object-top transition-transform duration-500 hover:scale-105"
         />
         <div className="absolute top-3 right-3 px-2.5 py-1 rounded-full glass-panel bg-light-surface/85 dark:bg-dark-surface/85 border border-light-outline-variant dark:border-dark-outline-variant font-mono text-[11px] text-light-on-surface dark:text-dark-on-surface">
           {project.date}
@@ -197,8 +197,19 @@ export function ProjectsSection() {
                   className="inline-flex items-center justify-center gap-gutter-sm px-6 py-3 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container transition-all active:scale-95"
                 >
                   <Play className="w-4 h-4" />
-                  <span>Launch Live Graph Demo</span>
+                  <span>Launch Interactive Graph</span>
                 </button>
+                {panopticon.liveUrl && (
+                  <a
+                    href={panopticon.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-lg hover:opacity-90 transition-all"
+                  >
+                    <span>Live Demo</span>
+                    <ExternalLink className="w-4 h-4" />
+                  </a>
+                )}
                 <a
                   href={panopticon.githubUrl}
                   target="_blank"
@@ -234,15 +245,29 @@ export function ProjectsSection() {
                     </span>
                   ))}
                 </div>
-                <a
-                  href={echostream.githubUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:border-light-secondary dark:hover:border-dark-secondary transition-colors"
-                >
-                  <span>GitHub Repo</span>
-                  <ArrowUpRight className="w-4 h-4" />
-                </a>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  {echostream.liveUrl && (
+                    <a
+                      href={echostream.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      data-cursor="LIVE"
+                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-light-secondary dark:bg-dark-secondary text-light-on-secondary dark:text-dark-on-secondary font-label text-label-md hover:opacity-90 active:scale-95 transition-all"
+                    >
+                      <span>Live Demo</span>
+                      <ExternalLink className="w-3.5 h-3.5" />
+                    </a>
+                  )}
+                  <a
+                    href={echostream.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md text-light-on-surface dark:text-dark-on-surface hover:border-light-secondary dark:hover:border-dark-secondary transition-colors"
+                  >
+                    <span>GitHub Repo</span>
+                    <ArrowUpRight className="w-4 h-4" />
+                  </a>
+                </div>
               </div>
             </div>
 

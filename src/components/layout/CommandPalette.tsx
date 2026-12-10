@@ -130,6 +130,15 @@ export function CommandPalette({
         },
       },
       {
+        id: 'open-echostream-live',
+        label: 'Open EchoStream Live Demo (Vercel)',
+        badge: 'LIVE DEMO',
+        keywords: 'echostream live demo vercel app saas',
+        run: () => {
+          window.open('https://micro-saas-repurposing.vercel.app/', '_blank', 'noopener,noreferrer');
+        },
+      },
+      {
         id: 'open-github',
         label: 'Open GitHub Profile (Harsh-Vardhan17Singh)',
         badge: 'GITHUB',
