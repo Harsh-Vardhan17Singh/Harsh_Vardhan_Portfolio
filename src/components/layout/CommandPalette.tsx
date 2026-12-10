@@ -130,6 +130,15 @@ export function CommandPalette({
         },
       },
       {
+        id: 'open-panopticon-live',
+        label: 'Open Panopticon Live Demo (Vercel)',
+        badge: 'LIVE DEMO',
+        keywords: 'panopticon live demo vercel graph ai',
+        run: () => {
+          window.open('https://panopticongraphai.vercel.app/', '_blank', 'noopener,noreferrer');
+        },
+      },
+      {
         id: 'open-echostream-live',
         label: 'Open EchoStream Live Demo (Vercel)',
         badge: 'LIVE DEMO',

@@ -167,6 +167,7 @@ export const PROJECTS: ProjectItem[] = [
     imageAlt: 'Panopticon Intelligent Payment Graph AI platform screenshot',
     imageCaption: 'NEO4J · GRAPHSAGE · LOUVAIN',
     githubUrl: 'https://github.com/Harsh-Vardhan17Singh',
+    liveUrl: 'https://panopticongraphai.vercel.app/',
     demoType: 'panopticon',
     architecture:
       'Modeled six core entity types in Neo4j and implemented GraphSAGE inductive node embeddings paired with Louvain community detection for unsupervised fraud ring discovery.',
