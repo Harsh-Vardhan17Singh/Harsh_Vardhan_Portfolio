@@ -237,7 +237,32 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                   {PROJECTS.map((proj) => (
                     <div key={proj.id}>
                       <div className="flex flex-wrap justify-between gap-2">
-                        <p className="font-title text-title-md">{proj.title}</p>
+                        <div className="flex flex-wrap items-baseline gap-2">
+                          <p className="font-title text-title-md">{proj.title}</p>
+                          <span className="font-mono text-[11px] text-light-secondary dark:text-dark-secondary">
+                            <a
+                              href={proj.githubUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="hover:underline"
+                            >
+                              GitHub
+                            </a>
+                            {proj.liveUrl && (
+                              <>
+                                {' | '}
+                                <a
+                                  href={proj.liveUrl}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="hover:underline"
+                                >
+                                  Live Demo
+                                </a>
+                              </>
+                            )}
+                          </span>
+                        </div>
                         <span className="font-mono text-[12px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
                           {proj.date}
                         </span>

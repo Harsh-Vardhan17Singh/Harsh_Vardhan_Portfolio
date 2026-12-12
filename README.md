@@ -25,10 +25,10 @@ A modular, production-ready personal portfolio built with **React**, **TypeScrip
 
 ## Featured Systems Included
 
-| Project | Stack | Live Deployment | Interactive Portfolio Sandbox |
-| :--- | :--- | :--- | :--- |
-| **Panopticon — Intelligent Payment Graph AI** | Next.js, TypeScript, FastAPI, Neo4j, GraphSAGE, Louvain | [panopticongraphai.vercel.app](https://panopticongraphai.vercel.app/) | Clickable 6-entity graph explorer modal with Louvain cluster filtering & 2-hop anomaly trace |
-| **EchoStream — AI Content Repurposing SaaS** | Flask, Python, HTML/CSS, JavaScript, LLM APIs | [micro-saas-repurposing.vercel.app](https://micro-saas-repurposing.vercel.app/) | Live 5-format pipeline sandbox (LinkedIn, Thread, Blog, Digest, Script) with copyable output |
+| Project | Stack | Repository | Live Deployment | Interactive Portfolio Sandbox |
+| :--- | :--- | :--- | :--- | :--- |
+| **Panopticon — Intelligent Payment Graph AI** | Next.js, TypeScript, FastAPI, Neo4j, GraphSAGE, Louvain | [Panopticon_Graph_AI](https://github.com/Harsh-Vardhan17Singh/Panopticon_Graph_AI) | [panopticongraphai.vercel.app](https://panopticongraphai.vercel.app/) | Clickable 6-entity graph explorer modal with Louvain cluster filtering & 2-hop anomaly trace |
+| **EchoStream — AI Content Repurposing SaaS** | Flask, Python, HTML/CSS, JavaScript, LLM APIs | [Micro-Saas-Repurposing](https://github.com/Harsh-Vardhan17Singh/Micro-Saas-Repurposing) | [micro-saas-repurposing.vercel.app](https://micro-saas-repurposing.vercel.app/) | Live 5-format pipeline sandbox (LinkedIn, Thread, Blog, Digest, Script) with copyable output |
 
 <p align="center">
   <img src="public/images/panopticon.png" alt="Panopticon — Intelligent Payment Graph AI" width="48%" />
