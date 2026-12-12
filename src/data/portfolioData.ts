@@ -166,7 +166,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/images/panopticon.png',
     imageAlt: 'Panopticon Intelligent Payment Graph AI platform screenshot',
     imageCaption: 'NEO4J · GRAPHSAGE · LOUVAIN',
-    githubUrl: 'https://github.com/Harsh-Vardhan17Singh',
+    githubUrl: 'https://github.com/Harsh-Vardhan17Singh/Panopticon_Graph_AI',
     liveUrl: 'https://panopticongraphai.vercel.app/',
     demoType: 'panopticon',
     architecture:
@@ -191,7 +191,7 @@ export const PROJECTS: ProjectItem[] = [
     image: '/images/echostream.jpg',
     imageAlt: 'EchoStream AI Content Repurposing SaaS platform screenshot',
     imageCaption: 'FLASK · PYTHON · LLM APIS',
-    githubUrl: 'https://github.com/Harsh-Vardhan17Singh',
+    githubUrl: 'https://github.com/Harsh-Vardhan17Singh/Micro-Saas-Repurposing',
     liveUrl: 'https://micro-saas-repurposing.vercel.app/',
     demoType: 'echostream',
     architecture:
