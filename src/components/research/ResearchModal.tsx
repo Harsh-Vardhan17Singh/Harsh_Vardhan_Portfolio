@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Activity, CheckCircle2, KeyRound, ShieldCheck, X } from 'lucide-react';
 import { ResearchItem } from '../../data/portfolioData';
+import { useEscapeClose } from '../../hooks/useEscapeClose';
 
 interface ResearchModalProps {
   item: ResearchItem | null;
@@ -15,6 +16,7 @@ const PACKET_PRESETS = [
 ];
 
 export function ResearchModal({ item, onClose }: ResearchModalProps) {
+  useEscapeClose(Boolean(item), onClose);
   const [packetIdx, setPacketIdx] = useState(0);
   const [sigInput, setSigInput] = useState('HVS-RSA-2026-AUTH-TOKEN');
   const [sigTampered, setSigTampered] = useState(false);

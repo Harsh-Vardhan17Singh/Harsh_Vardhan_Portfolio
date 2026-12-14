@@ -9,6 +9,7 @@ import {
   RESEARCH_PROJECTS,
   SKILL_CATEGORIES_FULL,
 } from '../../data/portfolioData';
+import { useEscapeClose } from '../../hooks/useEscapeClose';
 import { useToast } from '../../hooks/useToast';
 
 interface ResumeModalProps {
@@ -17,6 +18,7 @@ interface ResumeModalProps {
 }
 
 export function ResumeModal({ open, onClose }: ResumeModalProps) {
+  useEscapeClose(open, onClose);
   const { pushToast } = useToast();
 
   const handlePrint = () => {

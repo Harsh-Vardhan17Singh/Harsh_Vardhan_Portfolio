@@ -1,24 +1,47 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 
 interface BootPreloaderProps {
   onComplete?: () => void;
 }
 
+const BOOT_SESSION_KEY = 'hvs-booted-v1';
+
 export function BootPreloader({ onComplete }: BootPreloaderProps) {
-  const [visible, setVisible] = useState(true);
+  const [visible, setVisible] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    return sessionStorage.getItem(BOOT_SESSION_KEY) !== '1';
+  });
   const [progress, setProgress] = useState(0);
 
+  const finishBoot = useCallback(() => {
+    try {
+      sessionStorage.setItem(BOOT_SESSION_KEY, '1');
+    } catch {
+      // Ignore storage failures in restricted contexts
+    }
+    setVisible(false);
+    onComplete?.();
+  }, [onComplete]);
+
   useEffect(() => {
+    if (!visible) return;
+
     const prefersReduced =
       typeof window !== 'undefined' &&
       window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
     if (prefersReduced) {
-      setVisible(false);
-      onComplete?.();
+      finishBoot();
       return;
     }
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        finishBoot();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
 
     let frame = 0;
     const start = performance.now();
@@ -32,15 +55,17 @@ export function BootPreloader({ onComplete }: BootPreloaderProps) {
         frame = requestAnimationFrame(step);
       } else {
         setTimeout(() => {
-          setVisible(false);
-          onComplete?.();
+          finishBoot();
         }, 160);
       }
     };
 
     frame = requestAnimationFrame(step);
-    return () => cancelAnimationFrame(frame);
-  }, [onComplete]);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [visible, finishBoot]);
 
   return (
     <AnimatePresence>
@@ -62,10 +87,7 @@ export function BootPreloader({ onComplete }: BootPreloaderProps) {
             </div>
             <button
               type="button"
-              onClick={() => {
-                setVisible(false);
-                onComplete?.();
-              }}
+              onClick={finishBoot}
               className="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-primary dark:hover:text-dark-primary transition-colors"
             >
               SKIP [ESC]

@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Activity, AlertTriangle, CheckCircle2, Network, ShieldAlert, X } from 'lucide-react';
+import { useEscapeClose } from '../../hooks/useEscapeClose';
 
 interface GraphEntity {
   id: string;
@@ -112,6 +113,7 @@ interface PanopticonDemoModalProps {
 }
 
 export function PanopticonDemoModal({ open, onClose }: PanopticonDemoModalProps) {
+  useEscapeClose(open, onClose);
   const [selectedId, setSelectedId] = useState<string>('clst-a');
   const [clusterFilter, setClusterFilter] = useState<'ALL' | 'A' | 'B'>('ALL');
   const [traceActive, setTraceActive] = useState(false);
