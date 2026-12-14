@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { ArrowDown, Check, Copy, ExternalLink, FileText } from 'lucide-react';
 import { PROFILE } from '../../data/portfolioData';
+import { useGitHubStats } from '../../hooks/useGitHubStats';
 import { useMagnetic } from '../../hooks/useMagnetic';
 import { useToast } from '../../hooks/useToast';
 import { NeuralSphereCanvas } from './NeuralSphereCanvas';
@@ -16,6 +17,7 @@ interface HeroSectionProps {
 export function HeroSection({ isDark, sphereBoostTrigger, onOpenResume }: HeroSectionProps) {
   const [copied, setCopied] = useState(false);
   const { pushToast } = useToast();
+  const githubStats = useGitHubStats();
   const magPrimary = useMagnetic(0.22);
   const magSecondary = useMagnetic(0.22);
 
@@ -163,7 +165,7 @@ export function HeroSection({ isDark, sphereBoostTrigger, onOpenResume }: HeroSe
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1 hover:text-light-primary dark:hover:text-dark-primary transition-colors"
               >
-                <span>GitHub</span>
+                <span>GitHub{githubStats ? ` (${githubStats.publicRepos} repos)` : ''}</span>
                 <ExternalLink className="w-3 h-3" />
               </a>
               <span>/</span>

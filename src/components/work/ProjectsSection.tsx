@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { ArrowUpRight, CheckCircle2, ExternalLink, Play } from 'lucide-react';
+import { ArrowRight, ArrowUpRight, CheckCircle2, ExternalLink, Play } from 'lucide-react';
 import { PROJECTS, ProjectItem } from '../../data/portfolioData';
 import { EchoStreamSandbox } from './EchoStreamSandbox';
 import { PanopticonDemoModal } from './PanopticonDemoModal';
@@ -41,6 +41,45 @@ function TiltMediaCard({ project }: { project: ProjectItem }) {
         <span className="font-mono text-mono-sm text-light-secondary dark:text-dark-secondary tabular-nums">
           PRODUCTION BUILD
         </span>
+      </div>
+    </div>
+  );
+}
+
+function ArchitecturePipeline({
+  nodes,
+  accent,
+}: {
+  nodes: { label: string; sub: string }[];
+  accent: 'primary' | 'secondary';
+}) {
+  return (
+    <div className="rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container p-3">
+      <span className="font-mono text-[10px] tracking-wider uppercase text-light-on-surface-variant dark:text-dark-on-surface-variant block mb-2">
+        SYSTEM DATA FLOW
+      </span>
+      <div className="flex flex-wrap items-center gap-1.5">
+        {nodes.map((node, idx) => (
+          <div key={node.label} className="flex items-center gap-1.5">
+            <div className="px-2.5 py-1.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+              <span
+                className={`block font-mono text-[11px] font-semibold ${
+                  accent === 'primary'
+                    ? 'text-light-primary dark:text-dark-primary'
+                    : 'text-light-secondary dark:text-dark-secondary'
+                }`}
+              >
+                {node.label}
+              </span>
+              <span className="block font-mono text-[10px] text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                {node.sub}
+              </span>
+            </div>
+            {idx < nodes.length - 1 && (
+              <ArrowRight className="w-3.5 h-3.5 text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0" />
+            )}
+          </div>
+        ))}
       </div>
     </div>
   );
@@ -188,6 +227,16 @@ export function ProjectsSection() {
                 ))}
               </div>
 
+              <ArchitecturePipeline
+                accent="primary"
+                nodes={[
+                  { label: 'Next.js UI', sub: 'Investigation' },
+                  { label: 'FastAPI', sub: 'Risk API' },
+                  { label: 'Neo4j', sub: '6 Entities' },
+                  { label: 'GraphSAGE', sub: '+ Louvain' },
+                ]}
+              />
+
               {/* Working Action Buttons */}
               <div className="flex flex-wrap items-center gap-gutter-md pt-2">
                 <button
@@ -234,6 +283,15 @@ export function ProjectsSection() {
           >
             <div className="lg:col-span-6 lg:order-2 flex flex-col gap-gutter-md">
               <TiltMediaCard project={echostream} />
+              <ArchitecturePipeline
+                accent="secondary"
+                nodes={[
+                  { label: '1 Source', sub: 'Input Text' },
+                  { label: 'Flask API', sub: 'Orchestrator' },
+                  { label: 'LLM Engine', sub: 'Parallel Gen' },
+                  { label: '5 Channels', sub: '<10s Target' },
+                ]}
+              />
               <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
                 <div className="flex flex-wrap gap-2">
                   {echostream.techStack.map((tech) => (
