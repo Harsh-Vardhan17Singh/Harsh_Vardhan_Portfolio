@@ -17,10 +17,6 @@ Building graph intelligence platforms, LLM-powered SaaS products, and resilient 
 
 ---
 
-## Overview
-
-A modular, production-ready personal portfolio built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **Framer Motion**. Designed with an editorial Obsidian / Warm Ivory palette (`Instrument Serif`, `Instrument Sans`, `Spline Sans Mono`), custom 3D HTML5 Canvas engines, interactive project sandboxes, and a printable resume dossier.
-
 ---
 
 ## Featured Systems Included
