@@ -393,14 +393,49 @@ export const SKILL_CATEGORIES_FULL = [
   { group: 'Databases & Tools', items: ['Neo4j', 'SQL', 'GitHub', 'Vercel', 'Data Structures & Algorithms'] },
 ];
 
-export const ACHIEVEMENTS = [
+export interface AchievementItem {
+  id: string;
+  metric: string;
+  title: string;
+  detail: string;
+  progress: number;
+  accent: 'primary' | 'secondary';
+  badge?: string;
+  photos?: { src: string; caption: string }[];
+}
+
+export const ACHIEVEMENTS: AchievementItem[] = [
+  {
+    id: 'lenovo-leap',
+    metric: '4th',
+    title: 'Lenovo LEAP Hackathon 2026',
+    detail:
+      'Secured 4th Position at Lenovo LEAP Hackathon 2026 (AKTU New Campus, Lucknow, Sep 2026) — awarded Certificate of Excellence & Lenovo prize.',
+    progress: 96,
+    accent: 'secondary',
+    badge: 'AKTU LUCKNOW · SEP 2026',
+    photos: [
+      {
+        src: '/images/hackathon/lenovo-leap-stage.jpg',
+        caption: 'Award Ceremony at AKTU New Campus, Lucknow · Lenovo & BharatCares (18 Sep 2026)',
+      },
+      {
+        src: '/images/hackathon/lenovo-leap-portrait.jpg',
+        caption: 'Holding Certificate of Excellence & Lenovo Prize Kit (#CodeWithPurpose)',
+      },
+      {
+        src: '/images/hackathon/lenovo-leap-certificate.jpg',
+        caption: 'Certificate of Excellence — 4th Position · AI in Education & Skilling',
+      },
+    ],
+  },
   {
     id: 'leetcode',
     metric: '150+',
     title: 'LeetCode Problems Solved',
     detail: '100+ solved in C++ and 25+ in SQL with strong algorithmic problem-solving fundamentals.',
     progress: 82,
-    accent: 'primary' as const,
+    accent: 'primary',
   },
   {
     id: 'platforms',
@@ -408,7 +443,7 @@ export const ACHIEVEMENTS = [
     title: 'Production AI Platforms',
     detail: 'Built and deployed an AI-powered SaaS application (EchoStream) and a graph-based intelligence platform (Panopticon).',
     progress: 92,
-    accent: 'secondary' as const,
+    accent: 'secondary',
   },
   {
     id: 'research',
@@ -416,7 +451,7 @@ export const ACHIEVEMENTS = [
     title: 'Academic Security Research',
     detail: 'Conducted research on AI-based Digital Signature Verification and ML-based Network Intrusion Detection.',
     progress: 88,
-    accent: 'primary' as const,
+    accent: 'primary',
   },
 ];
 
