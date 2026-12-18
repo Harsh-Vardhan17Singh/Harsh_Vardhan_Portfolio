@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://harsh-vardhan-portfolio-nu.vercel.app/sitemap.xml

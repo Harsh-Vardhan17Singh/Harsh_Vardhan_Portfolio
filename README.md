@@ -11,11 +11,11 @@ Building graph intelligence platforms, LLM-powered SaaS products, and resilient 
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-161513?style=for-the-badge&logo=tailwindcss&logoColor=FFB4A6)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.15-161513?style=for-the-badge&logo=framer&logoColor=80D5CB)](https://www.framer.com/motion/)
 
-[GitHub](https://github.com/Harsh-Vardhan17Singh) · [LinkedIn](https://www.linkedin.com/in/harsh-vardhan-singh/) · [LeetCode](https://leetcode.com/u/Harsh_Vardhan_Singh171827/) · [Panopticon Live](https://panopticongraphai.vercel.app/) · [EchoStream Live](https://micro-saas-repurposing.vercel.app/)
+**Live Portfolio:** [harsh-vardhan-portfolio-nu.vercel.app](https://harsh-vardhan-portfolio-nu.vercel.app/)
+
+[Live Site](https://harsh-vardhan-portfolio-nu.vercel.app/) · [GitHub](https://github.com/Harsh-Vardhan17Singh) · [LinkedIn](https://www.linkedin.com/in/harsh-vardhan-singh/) · [LeetCode](https://leetcode.com/u/Harsh_Vardhan_Singh171827/) · [Panopticon Live](https://panopticongraphai.vercel.app/) · [EchoStream Live](https://micro-saas-repurposing.vercel.app/)
 
 </div>
-
----
 
 ---
 
