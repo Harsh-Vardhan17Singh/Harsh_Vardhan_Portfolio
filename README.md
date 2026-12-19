@@ -5,17 +5,73 @@
 **AI/ML Engineer & Full Stack Developer**  
 Building graph intelligence platforms, LLM-powered SaaS products, and resilient full-stack systems.
 
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Vercel-006A63?style=for-the-badge&logo=vercel&logoColor=FFFFFF)](https://harsh-vardhan-portfolio-nu.vercel.app/)
 [![React](https://img.shields.io/badge/React-18.3-161513?style=for-the-badge&logo=react&logoColor=80D5CB)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-161513?style=for-the-badge&logo=typescript&logoColor=FFB4A6)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-6.0-161513?style=for-the-badge&logo=vite&logoColor=80D5CB)](https://vitejs.dev/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-161513?style=for-the-badge&logo=tailwindcss&logoColor=FFB4A6)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.15-161513?style=for-the-badge&logo=framer&logoColor=80D5CB)](https://www.framer.com/motion/)
 
-**Live Portfolio:** [harsh-vardhan-portfolio-nu.vercel.app](https://harsh-vardhan-portfolio-nu.vercel.app/)
-
 [Live Site](https://harsh-vardhan-portfolio-nu.vercel.app/) · [GitHub](https://github.com/Harsh-Vardhan17Singh) · [LinkedIn](https://www.linkedin.com/in/harsh-vardhan-singh/) · [LeetCode](https://leetcode.com/u/Harsh_Vardhan_Singh171827/) · [Panopticon Live](https://panopticongraphai.vercel.app/) · [EchoStream Live](https://micro-saas-repurposing.vercel.app/)
 
+<br />
+
+<img src="public/og-preview.png" alt="Harsh Vardhan Singh Portfolio Social Preview" width="88%" />
+
 </div>
+
+---
+
+## Overview
+
+A modular, production-ready personal portfolio built with **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **Framer Motion**. Designed around a dual-theme editorial aesthetic (**Obsidian Dark** & **Warm Ivory Light**), it pairs custom HTML5 3D Canvas engines with interactive engineering sandboxes, live GitHub telemetry, an award gallery, and a print-ready resume dossier.
+
+---
+
+## System Architecture
+
+```mermaid
+flowchart TB
+    Entry["index.html + SEO / OG Meta"] --> Main["src/main.tsx"]
+    Main --> App["src/App.tsx (ToastProvider + PortfolioShell)"]
+
+    Data["src/data/portfolioData.ts (Single Source of Truth)"] --> App
+    Hooks["src/hooks/ (useTheme, useToast, useMagnetic, useEscapeClose, useGitHubStats)"] --> App
+
+    subgraph ExperienceLayers["Interactive Portfolio Layers"]
+        direction LR
+        Chrome["Layout Chrome: BootPreloader, CustomCursor, ScrollProgress, Header, Footer"]
+        Hero["Hero & 3D Engine: 72-Node Sphere, Payment Graph, LLM Prism"]
+        Work["Flagship Sandboxes: Panopticon Graph Modal & EchoStream 5-Format Runner"]
+        Timeline["Career & Research: Timeline Rail + NIDS & Signature Simulators"]
+        Skills["3D Matrix & Awards: Particle Constellation + Hackathon Photo Lightbox"]
+        Overlays["Global Overlays: Command Palette (Ctrl/Cmd+K) & Printable Resume PDF"]
+    end
+
+    App --> Chrome
+    App --> Hero
+    App --> Work
+    App --> Timeline
+    App --> Skills
+    App --> Overlays
+```
+
+---
+
+## Runtime Data & Inquiry Pipeline
+
+```mermaid
+flowchart LR
+    Visitor["Portfolio Visitor"] -->|1st Visit| Boot["BootPreloader (sessionStorage cache + ESC skip)"]
+    Visitor -->|Ctrl/Cmd + K| Cmd["CommandPalette (Fuzzy Jump, Theme, Copy, Live Demos)"]
+    Visitor -->|Hero Mount| GH["useGitHubStats (api.github.com -> sessionStorage)"]
+
+    Visitor -->|Submit Inquiry| Form["ContactSection Validation"]
+    Form -->|Primary| FormSubmit["FormSubmit AJAX POST -> Gmail Inbox"]
+    Form -->|Fallback 1| Gmail["Gmail Web Compose URL"]
+    Form -->|Fallback 2| Mailto["Default Mail App (mailto:)"]
+    Form -->|Fallback 3| Clipboard["One-Click Copy Draft"]
+```
 
 ---
 
@@ -34,58 +90,74 @@ Building graph intelligence platforms, LLM-powered SaaS products, and resilient 
 
 ---
 
-## Key Features & Interactive Modules
+## Highlights & Recognition
 
-- **Editorial Boot Sequence & Kinetic UX**: Animated `HVS // CORE_BOOT` preloader curtain, dual-ring spring `CustomCursor` with contextual action pills (`ORBIT`, `EXPLORE`, `DEMO`, `COPY`), magnetic CTA hover pull, and scroll-progress hairline.
-- **3-Mode Interactive 3D Hero Canvas (`NeuralSphereCanvas`)**: Switch live between **Sphere** (72-node Fibonacci lattice with synaptic pulses), **Graph** (6-entity GraphSAGE cluster preview), and **LLM** (1-to-5 parallel output stream prism), with drag-to-orbit and **Boost** controls.
-- **Interactive Career & Academic Timeline**: Animated vertical progress rail with milestone switching across **Abreonix CyberSecurity** (`+20% AI Accuracy`), **RajSoftTravel** (`+30% Efficiency`), and **IILM University** (`9.04 CGPA`).
-- **Security & AI Research Lab**: Detailed research briefs with built-in interactive simulations for **ML-Based Network Intrusion Detection (NIDS)** and **AI-Based Digital Signature Verification**.
-- **3D Perspective Skills Matrix & Particle Constellation**: Category filters (`All`, `AI / ML`, `Full Stack`, `Security & DBs`), cursor-steered 3D particle field with **Pulse Field** burst, applied-project context bar, and expandable resume skill taxonomy.
-- **Searchable Command Palette (`⌘K` / `Ctrl+K`)**: Keyboard-navigable (`↑`, `↓`, `Enter`, `Esc`) quick launcher for sections, live project demos, GitHub/LeetCode profiles, theme switching, and clipboard copy actions.
-- **Printable Resume Dossier (`ResumeModal`)**: Formatted full-resume view with **Print / Save PDF** (`print.css`) and **Copy Text** support.
-- **Multi-Channel Contact Form (`ContactSection`)**: Direct async submission via FormSubmit with validation, loading/success feedback, plus **Gmail Web**, **Mail App (`mailto:`)**, and **Copy Draft** fallbacks.
-- **Studio Dark / Light Theme**: Persistent Obsidian Dark (`#161513`) and Warm Ivory Light (`#F7F6F2`) modes.
+- **4th Position — Lenovo LEAP Hackathon 2026** (AKTU New Campus, Lucknow · Sep 2026): Awarded **Certificate of Excellence** & Lenovo prize kit (*AI in Education & Skilling*, organized by Lenovo & BharatCares) — integrated with an interactive 3-photo verification lightbox in `AchievementsGrid`.
+- **150+ LeetCode Problems Solved**: Including 100+ in C++ and 25+ in SQL.
+- **2 Academic Security Research Tracks**: *ML-Based Network Intrusion Detection System (NIDS)* & *AI-Based Digital Signature Verification* with interactive browser simulations.
+
+<p align="center">
+  <img src="public/images/hackathon/lenovo-leap-stage.jpg" alt="Lenovo LEAP Hackathon 2026 Award Ceremony at AKTU Lucknow" width="60%" />
+</p>
 
 ---
 
-## Tech Stack
+## Interactive Modules Breakdown
 
-| Layer | Technologies |
+- **Editorial Boot Sequence & Kinetic UX**: Session-aware `HVS // CORE_BOOT` preloader curtain (`ESC` skippable), dual-ring spring `CustomCursor` with contextual action pills (`ORBIT`, `EXPLORE`, `DEMO`, `COPY`, `PHOTOS`), magnetic CTA pull, and scroll-progress hairline.
+- **3-Mode Interactive 3D Hero Canvas (`NeuralSphereCanvas`)**: Switch live between **Sphere** (72-node Fibonacci lattice with synaptic pulses), **Graph** (6-entity GraphSAGE cluster preview), and **LLM** (1-to-5 parallel output stream prism), with drag-to-orbit and **Boost** controls.
+- **System Data Flow Diagrams**: Scannable architecture chains embedded directly in both flagship project sections.
+- **Interactive Career & Academic Timeline**: Animated vertical progress rail with milestone switching across **Abreonix CyberSecurity** (`+20% AI Accuracy`), **RajSoftTravel** (`+30% Efficiency`), and **IILM University** (`9.04 CGPA`).
+- **3D Perspective Skills Matrix & Particle Constellation**: Category filters (`All`, `AI / ML`, `Full Stack`, `Security & DBs`), cursor-steered 3D particle field with **Pulse Field** burst, applied-project context bar, and expandable resume skill taxonomy.
+- **Printable Resume Dossier (`ResumeModal`)**: Full formatted resume with clickable project repo/live links, **Print / Save PDF** (`print.css`), **Copy Text**, and `Escape`-key dismissal across all modals (`useEscapeClose`).
+
+---
+
+## Design System & Tech Stack
+
+| Category | Specification |
 | :--- | :--- |
 | **Framework & Language** | React `18.3`, TypeScript `5.7`, Vite `6.0` |
-| **Styling & Typography** | Tailwind CSS `3.4`, PostCSS, Autoprefixer, Instrument Serif / Sans, Spline Sans Mono |
-| **Animation & Icons** | Framer Motion `11.15`, Custom HTML5 2D/3D Canvas, Lucide React `0.468` |
-| **Deployment** | Vercel (`vercel.json` SPA rewrites pre-configured) |
+| **Styling & Motion** | Tailwind CSS `3.4`, Framer Motion `11.15`, Custom HTML5 2D/3D Canvas, Lucide React `0.468` |
+| **Typography** | `Instrument Serif` (Display), `Instrument Sans` (Body/UI), `Spline Sans Mono` (Telemetry/Code) |
+| **Color Tokens** | Obsidian `#161513` · Warm Ivory `#F7F6F2` · Vermilion `#B51D04` / `#FFB4A6` · Teal `#006A63` / `#80D5CB` |
+| **SEO & Hosting** | Vercel (`vercel.json`), OpenGraph (`1200×630`), Twitter Cards, `robots.txt`, `sitemap.xml` |
 
 ---
 
 ## Project Structure
 
 ```text
-├── index.html
+├── index.html                            # SEO, OpenGraph, Twitter Card & canonical meta
 ├── package.json
 ├── tailwind.config.js
 ├── tsconfig.json
-├── vercel.json
+├── vercel.json                           # SPA routing rewrites for Vercel
 ├── vite.config.ts
 ├── public/
 │   ├── favicon.svg
+│   ├── og-preview.png                    # 1200x630 social preview card
+│   ├── robots.txt
+│   ├── sitemap.xml
 │   └── images/
 │       ├── echostream.jpg
-│       └── panopticon.png
+│       ├── panopticon.png
+│       └── hackathon/                    # Lenovo LEAP Hackathon 2026 award & certificate photos
 └── src/
     ├── main.tsx
     ├── App.tsx
     ├── data/
-    │   └── portfolioData.ts              # Central data config (profile, socials, projects, research, skills)
+    │   └── portfolioData.ts              # Central config (profile, socials, projects, research, skills, awards)
     ├── hooks/
+    │   ├── useEscapeClose.ts             # Shared Escape-key + scroll-lock hook for modals
+    │   ├── useGitHubStats.ts             # Cached public GitHub repo stats fetcher
     │   ├── useMagnetic.ts
     │   ├── useTheme.ts
     │   └── useToast.tsx
     ├── styles/
     │   ├── index.css
     │   ├── animations.css
-    │   └── print.css
+    │   └── print.css                     # Clean print stylesheet for Resume Dossier PDF export
     └── components/
         ├── layout/                       # BootPreloader, CommandPalette, CustomCursor, Header, Footer, ScrollProgress, ToastContainer
         ├── hero/                         # HeroSection, NeuralSphereCanvas, TelemetryBar
@@ -121,23 +193,11 @@ npm run preview
 
 ---
 
-## Customization
+## Customization & Deployment
 
-All portfolio content—including bio, metrics, social links, project details, experience bullets, research briefs, skills, and certifications—is centralized in [`src/data/portfolioData.ts`](src/data/portfolioData.ts). Update that file to modify content without touching component logic.
-
----
-
-## Deployment
-
-### Vercel (Recommended)
-1. Push changes to GitHub.
-2. Import [`Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio`](https://github.com/Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio) on [vercel.com/new](https://vercel.com/new).
-3. Keep the default **Vite** preset (`npm run build`, output directory `dist`) and deploy — [`vercel.json`](vercel.json) is already configured.
-4. **Contact Form Activation**: Send one test message through the Contact form on your live site and click **Activate Form** in the confirmation email sent to your inbox.
-
-### Netlify
-- **Build command**: `npm run build`
-- **Publish directory**: `dist`
+- **Content Updates**: Edit [`src/data/portfolioData.ts`](src/data/portfolioData.ts) to update bio, metrics, social handles, projects, experience, research, skills, or achievements without modifying component logic.
+- **Vercel Deployment**: Import [`Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio`](https://github.com/Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio) on [vercel.com/new](https://vercel.com/new) with the default **Vite** preset (`npm run build` → `dist`).
+- **Netlify**: Build command `npm run build`, publish directory `dist`.
 
 ---
 
@@ -146,4 +206,5 @@ All portfolio content—including bio, metrics, social links, project details, e
 - **Name**: Harsh Vardhan Singh
 - **Email**: harshatwork171827@gmail.com
 - **Location**: Greater Noida, India
+- **Live Portfolio**: [harsh-vardhan-portfolio-nu.vercel.app](https://harsh-vardhan-portfolio-nu.vercel.app/)
 - **Profiles**: [GitHub](https://github.com/Harsh-Vardhan17Singh) · [LinkedIn](https://www.linkedin.com/in/harsh-vardhan-singh/) · [LeetCode](https://leetcode.com/u/Harsh_Vardhan_Singh171827/)
