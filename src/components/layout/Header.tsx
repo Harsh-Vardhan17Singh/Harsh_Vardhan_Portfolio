@@ -47,6 +47,10 @@ export function Header({ isDark, onToggleTheme, onOpenCommand, onOpenResume }: H
         {/* Monogram */}
         <a
           href="#top"
+          onClick={(e) => {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          }}
           className="inline-flex items-center gap-gutter-sm group focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm"
         >
           <span className="relative w-2.5 h-2.5 rounded-full bg-light-primary dark:bg-dark-primary pulse-dot transition-transform duration-state-change group-hover:scale-125" />

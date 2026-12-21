@@ -50,7 +50,7 @@ function PortfolioShell() {
         onOpenResume={() => setResumeOpen(true)}
       />
 
-      <main id="top" className="flex-1">
+      <main id="top" className="flex-1 scroll-mt-20">
         <HeroSection
           isDark={isDark}
           sphereBoostTrigger={sphereBoostTrigger}

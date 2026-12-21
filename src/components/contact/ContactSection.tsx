@@ -106,7 +106,7 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 no-print"
+      className="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 no-print scroll-mt-20"
     >
       <motion.div
         initial={{ opacity: 0, y: 18 }}

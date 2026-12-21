@@ -35,7 +35,10 @@ export function AchievementsGrid() {
 
   return (
     <>
-      <section className="max-w-7xl mx-auto px-page-margin py-16 lg:py-20 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <section
+        id="achievements"
+        className="max-w-7xl mx-auto px-page-margin py-16 lg:py-20 border-b border-light-outline-variant dark:border-dark-outline-variant scroll-mt-20"
+      >
         <div className="flex flex-col gap-12">
           {/* Achievements */}
           <div>
