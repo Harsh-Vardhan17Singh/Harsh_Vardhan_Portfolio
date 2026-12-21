@@ -96,7 +96,7 @@ export function ProjectsSection() {
     <>
       <section
         id="work"
-        className="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant"
+        className="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant scroll-mt-20"
       >
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -126,7 +126,7 @@ export function ProjectsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start"
+            className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start scroll-mt-24"
           >
             <div className="lg:col-span-6">
               <TiltMediaCard project={panopticon} />
@@ -279,7 +279,7 @@ export function ProjectsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.15 }}
             transition={{ duration: 0.5 }}
-            className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start pt-10 border-t border-light-outline-variant dark:border-dark-outline-variant"
+            className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start pt-10 border-t border-light-outline-variant dark:border-dark-outline-variant scroll-mt-24"
           >
             <div className="lg:col-span-6 lg:order-2 flex flex-col gap-gutter-md">
               <TiltMediaCard project={echostream} />

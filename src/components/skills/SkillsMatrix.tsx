@@ -89,7 +89,7 @@ export function SkillsMatrix({ isDark }: { isDark: boolean }) {
   return (
     <section
       id="stack"
-      className="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant"
+      className="max-w-7xl mx-auto px-page-margin py-16 lg:py-24 border-b border-light-outline-variant dark:border-dark-outline-variant scroll-mt-20"
     >
       <motion.div
         initial={{ opacity: 0, y: 18 }}
