@@ -29,9 +29,17 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
     const text = [
       `${PROFILE.name} — ${PROFILE.title}`,
       `${PROFILE.location} | ${PROFILE.phone} | ${PROFILE.email}`,
+      `GitHub: ${PROFILE.socials.github} | LinkedIn: ${PROFILE.socials.linkedin} | LeetCode: ${PROFILE.socials.leetcode}`,
+      '',
+      'PROFESSIONAL SUMMARY',
+      `${PROFILE.summary} Passionate about solving real-world problems through software engineering and AI.`,
       '',
       'EDUCATION',
       `${PROFILE.university.name} (${PROFILE.university.period}) - ${PROFILE.university.degree} | CGPA: ${PROFILE.university.cgpa}`,
+      `Academic focus: ${PROFILE.university.focus}`,
+      '',
+      'TECHNICAL SKILLS',
+      ...SKILL_CATEGORIES_FULL.map((cat) => `${cat.group}: ${cat.items.join(', ')}`),
       '',
       'EXPERIENCE',
       ...EXPERIENCES.slice(0, 2).map(
@@ -39,12 +47,26 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
       ),
       '',
       'PROJECTS',
-      ...PROJECTS.map((p) => `${p.title} (${p.date})\n- ${p.highlights.join('\n- ')}`),
+      ...PROJECTS.map(
+        (p) =>
+          `${p.title} (${p.date})\nTech Stack: ${p.techStack.join(', ')}\nGitHub: ${p.githubUrl}${
+            p.liveUrl ? ` | Live Demo: ${p.liveUrl}` : ''
+          }\n- ${p.highlights.join('\n- ')}`
+      ),
+      '',
+      'RESEARCH PROJECTS',
+      ...RESEARCH_PROJECTS.map((r) => `${r.title} (${r.year})\n- ${r.summary}`),
+      '',
+      'ACHIEVEMENTS & COMPETITIVE PROGRAMMING',
+      ...ACHIEVEMENTS.map((a) => `- ${a.detail}`),
+      '',
+      'CERTIFICATIONS',
+      ...CERTIFICATIONS.map((c) => `- ${c.title} – ${c.issuer}`),
     ].join('\n');
 
     navigator.clipboard?.writeText(text).catch(() => {});
     pushToast({
-      message: 'Plaintext resume copied to clipboard',
+      message: 'Complete resume copied to clipboard',
       tone: 'primary',
     });
   };
