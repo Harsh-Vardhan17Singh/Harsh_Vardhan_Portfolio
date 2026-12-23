@@ -93,6 +93,15 @@ export function CommandPalette({
         },
       },
       {
+        id: 'achievements',
+        label: 'Jump to Achievements & Lenovo LEAP Hackathon',
+        badge: 'AWARDS',
+        keywords: 'achievements hackathon lenovo leap awards leetcode certifications',
+        run: () => {
+          document.getElementById('achievements')?.scrollIntoView({ behavior: 'smooth' });
+        },
+      },
+      {
         id: 'resume',
         label: 'Open Printable Resume Dossier',
         badge: 'RESUME',

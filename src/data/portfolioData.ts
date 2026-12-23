@@ -142,6 +142,7 @@ export const PROFILE: ProfileData = {
 };
 
 export const MARQUEE_ITEMS: string[] = [
+  'LENOVO LEAP HACKATHON · 4TH PLACE',
   'GRAPHSAGE EMBEDDINGS',
   'NEO4J GRAPH INTELLIGENCE',
   'FASTAPI & FLASK',
