@@ -109,7 +109,8 @@ flowchart LR
 - **System Data Flow Diagrams**: Scannable architecture chains embedded directly in both flagship project sections.
 - **Interactive Career & Academic Timeline**: Animated vertical progress rail with milestone switching across **Abreonix CyberSecurity** (`+20% AI Accuracy`), **RajSoftTravel** (`+30% Efficiency`), and **IILM University** (`9.04 CGPA`).
 - **3D Perspective Skills Matrix & Particle Constellation**: Category filters (`All`, `AI / ML`, `Full Stack`, `Security & DBs`), cursor-steered 3D particle field with **Pulse Field** burst, applied-project context bar, and expandable resume skill taxonomy.
-- **Printable Resume Dossier (`ResumeModal`)**: Full formatted resume with clickable project repo/live links, **Print / Save PDF** (`print.css`), **Copy Text**, and `Escape`-key dismissal across all modals (`useEscapeClose`).
+- **Printable Resume Dossier (`ResumeModal`)**: Full formatted resume with clickable portfolio/project links, **Print / Save PDF** (`print.css`), complete **Copy Text** export (Summary, Links, Education, Skills, Experience, Projects, Research, Achievements, Certifications), and `Escape`-key dismissal across all modals (`useEscapeClose`).
+- **Accessible Sticky Navigation**: `scroll-mt-20` offsets across all section landmarks and smooth scroll-to-top controls so headings never tuck beneath the sticky header.
 
 ---
 
@@ -121,14 +122,14 @@ flowchart LR
 | **Styling & Motion** | Tailwind CSS `3.4`, Framer Motion `11.15`, Custom HTML5 2D/3D Canvas, Lucide React `0.468` |
 | **Typography** | `Instrument Serif` (Display), `Instrument Sans` (Body/UI), `Spline Sans Mono` (Telemetry/Code) |
 | **Color Tokens** | Obsidian `#161513` · Warm Ivory `#F7F6F2` · Vermilion `#B51D04` / `#FFB4A6` · Teal `#006A63` / `#80D5CB` |
-| **SEO & Hosting** | Vercel (`vercel.json`), OpenGraph (`1200×630`), Twitter Cards, `robots.txt`, `sitemap.xml` |
+| **SEO & Hosting** | Vercel (`vercel.json`), OpenGraph (`1200×630`), Twitter Cards, Schema.org JSON-LD (`Person` & `WebSite`), `robots.txt`, `sitemap.xml` |
 
 ---
 
 ## Project Structure
 
 ```text
-├── index.html                            # SEO, OpenGraph, Twitter Card & canonical meta
+├── index.html                            # SEO, OpenGraph, Twitter Card, canonical & JSON-LD schema
 ├── package.json
 ├── tailwind.config.js
 ├── tsconfig.json
@@ -195,9 +196,10 @@ npm run preview
 
 ## Customization & Deployment
 
-- **Content Updates**: Edit [`src/data/portfolioData.ts`](src/data/portfolioData.ts) to update bio, metrics, social handles, projects, experience, research, skills, or achievements without modifying component logic.
-- **Vercel Deployment**: Import [`Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio`](https://github.com/Harsh-Vardhan17Singh/Harsh_Vardhan_Portfolio) on [vercel.com/new](https://vercel.com/new) with the default **Vite** preset (`npm run build` → `dist`).
-- **Netlify**: Build command `npm run build`, publish directory `dist`.
+- **Content Updates**: Edit [`src/data/portfolioData.ts`](src/data/portfolioData.ts) to update bio, metrics, social/portfolio URLs, projects, experience, research, skills, or achievements without modifying component logic.
+- **Live Vercel Hosting**: Deployed at [harsh-vardhan-portfolio-nu.vercel.app](https://harsh-vardhan-portfolio-nu.vercel.app/) with automatic production rebuilds on every push to `main` ([`vercel.json`](vercel.json) handles SPA routing).
+- **Direct Contact Form**: Powered by FormSubmit (`ContactSection.tsx`) with live inbox delivery activated for `harshatwork171827@gmail.com` plus Gmail Web, `mailto:`, and Copy Draft fallbacks.
+- **Netlify (Alternative)**: Build command `npm run build`, publish directory `dist`.
 
 ---
 
