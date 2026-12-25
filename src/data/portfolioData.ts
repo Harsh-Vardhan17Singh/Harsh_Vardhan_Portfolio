@@ -5,6 +5,7 @@ export interface ProfileData {
   location: string;
   phone: string;
   email: string;
+  portfolioUrl: string;
   summary: string;
   university: {
     name: string;
@@ -99,6 +100,7 @@ export const PROFILE: ProfileData = {
   location: 'Greater Noida, India',
   phone: '+91 6375630121',
   email: 'harshatwork171827@gmail.com',
+  portfolioUrl: 'https://harsh-vardhan-portfolio-nu.vercel.app/',
   summary:
     'Computer Science undergraduate with hands-on experience in full stack development, AI-powered applications, REST API development, and machine learning. Experienced in integrating LLMs, building scalable web applications, and developing graph-based intelligence systems.',
   university: {
@@ -109,7 +111,7 @@ export const PROFILE: ProfileData = {
     cgpa: '9.04',
     focus: 'Artificial Intelligence, Machine Learning, Full Stack Development, and Problem Solving.',
   },
-  // Update these URLs with your exact handles before deploying
+  // Verified live profile and social URLs
   socials: {
     linkedin: 'https://www.linkedin.com/in/harsh-vardhan-singh/',
     github: 'https://github.com/Harsh-Vardhan17Singh',

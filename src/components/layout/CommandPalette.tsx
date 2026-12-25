@@ -111,6 +111,20 @@ export function CommandPalette({
         },
       },
       {
+        id: 'copy-portfolio-url',
+        label: 'Copy Live Portfolio URL (Vercel)',
+        badge: 'COPY',
+        keywords: 'portfolio live url link share copy vercel',
+        run: () => {
+          navigator.clipboard?.writeText(PROFILE.portfolioUrl).catch(() => {});
+          pushToast({
+            message: 'Portfolio URL copied to clipboard',
+            detail: PROFILE.portfolioUrl,
+            tone: 'primary',
+          });
+        },
+      },
+      {
         id: 'copy-email',
         label: `Copy Email (${PROFILE.email})`,
         badge: 'COPY',

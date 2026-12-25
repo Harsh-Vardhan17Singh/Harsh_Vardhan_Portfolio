@@ -29,7 +29,7 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
     const text = [
       `${PROFILE.name} — ${PROFILE.title}`,
       `${PROFILE.location} | ${PROFILE.phone} | ${PROFILE.email}`,
-      `GitHub: ${PROFILE.socials.github} | LinkedIn: ${PROFILE.socials.linkedin} | LeetCode: ${PROFILE.socials.leetcode}`,
+      `Portfolio: ${PROFILE.portfolioUrl} | GitHub: ${PROFILE.socials.github} | LinkedIn: ${PROFILE.socials.linkedin} | LeetCode: ${PROFILE.socials.leetcode}`,
       '',
       'PROFESSIONAL SUMMARY',
       `${PROFILE.summary} Passionate about solving real-world problems through software engineering and AI.`,
@@ -142,7 +142,16 @@ export function ResumeModal({ open, onClose }: ResumeModalProps) {
                 <p className="font-mono text-[12px] text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1">
                   {PROFILE.location} | {PROFILE.phone} | {PROFILE.email}
                 </p>
-                <div className="flex items-center justify-center gap-3 font-mono text-[12px] text-light-secondary dark:text-dark-secondary mt-1.5">
+                <div className="flex flex-wrap items-center justify-center gap-3 font-mono text-[12px] text-light-secondary dark:text-dark-secondary mt-1.5">
+                  <a
+                    href={PROFILE.portfolioUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:underline"
+                  >
+                    Portfolio
+                  </a>
+                  <span className="text-light-outline-variant dark:text-dark-outline-variant">|</span>
                   <a
                     href={PROFILE.socials.linkedin}
                     target="_blank"
