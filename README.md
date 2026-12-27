@@ -112,6 +112,14 @@ flowchart LR
 - **Printable Resume Dossier (`ResumeModal`)**: Full formatted resume with clickable portfolio/project links, **Print / Save PDF** (`print.css`), complete **Copy Text** export (Summary, Links, Education, Skills, Experience, Projects, Research, Achievements, Certifications), and `Escape`-key dismissal across all modals (`useEscapeClose`).
 - **Accessible Sticky Navigation**: `scroll-mt-20` offsets across all section landmarks and smooth scroll-to-top controls so headings never tuck beneath the sticky header.
 
+### Keyboard Shortcuts
+
+| Shortcut | Action |
+| :--- | :--- |
+| `Cmd + K` / `Ctrl + K` | Toggle the searchable Command Palette |
+| `↑` / `↓` + `Enter` | Navigate and execute Command Palette actions |
+| `Esc` | Skip boot preloader or close any open modal / palette |
+
 ---
 
 ## Design System & Tech Stack
