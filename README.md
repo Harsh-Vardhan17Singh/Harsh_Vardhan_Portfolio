@@ -93,7 +93,7 @@ flowchart LR
 ## Highlights & Recognition
 
 - **4th Position — Lenovo LEAP Hackathon 2026** (AKTU New Campus, Lucknow · Sep 2026): Awarded **Certificate of Excellence** & Lenovo prize kit (*AI in Education & Skilling*, organized by Lenovo & BharatCares) — integrated with an interactive 3-photo verification lightbox in `AchievementsGrid`.
-- **150+ LeetCode Problems Solved**: Including 100+ in C++ and 25+ in SQL.
+- **150+ LeetCode Problems Solved**: Including 120+ in C++ and 25+ in SQL.
 - **2 Academic Security Research Tracks**: *ML-Based Network Intrusion Detection System (NIDS)* & *AI-Based Digital Signature Verification* with interactive browser simulations.
 
 <p align="center">
